@@ -588,7 +588,7 @@
     <h3>Book a consultation</h3>
     <p class="sub">Tell us a little about you and we'll reach out to confirm your time.</p>
     <div class="field"><label>Full name</label><input id="b_name" placeholder="Your name"></div>
-    <div class="row2"><div class="field"><label>Email</label><input id="b_email" type="email" placeholder="you@email.com"></div><div class="field"><label>Phone</label><input id="b_phone" placeholder="(555) 000‑0000"></div></div>
+    <div class="row2"><div class="field"><label>Email</label><input id="b_email" type="email" placeholder="you@email.com"></div><div class="field"><label>Phone</label><input id="b_phone" placeholder="(909) 000-0000"></div></div>
     <div class="row2"><div class="field"><label>This visit is for</label><select id="b_for"><option>Myself</option><option>My child</option><option>A family member</option></select></div><div class="field"><label>Preferred date</label><input id="b_date" type="date"></div></div>
     <div class="field"><label>State you’re located in</label><input id="b_state" placeholder="e.g. Los Angeles, San Diego"></div>
     <div class="field"><label>Visit type</label><select id="b_visit"><option>Telehealth (secure video)</option></select></div>
@@ -744,7 +744,7 @@
 
   /* ---------- settings / storage (server-backed via Cloudflare Worker) ---------- */
   var API='https://zenzone-api.fern-swift.workers.dev';
-  var LS='kairos_settings_v2';
+  var LS='zenzone_settings_v2';
   function clone(o){return JSON.parse(JSON.stringify(o));}
   var STATE=null, AUTH_PW='', adminOpen=false;
   var DEF={
@@ -840,7 +840,7 @@
   /* lightweight visit tracking (for admin analytics) */
   (function(){
     var vid, first=false;
-    try{ vid=localStorage.getItem('kairos_vid'); if(!vid){ vid=Date.now().toString(36)+Math.random().toString(36).slice(2,8); localStorage.setItem('kairos_vid',vid); first=true; } }catch(e){ vid='anon'; }
+    try{ vid=localStorage.getItem('zenzone_vid'); if(!vid){ vid=Date.now().toString(36)+Math.random().toString(36).slice(2,8); localStorage.setItem('zenzone_vid',vid); first=true; } }catch(e){ vid='anon'; }
     try{ fetch(API+'/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({vid:vid,first:first})}); }catch(e){}
   })();
 
@@ -885,7 +885,7 @@
     var m=document.getElementById('bookMsg');
     if(!val('b_name')||!val('b_email')||!val('b_phone')){m.textContent='Please add your name, email and phone.';m.style.color='#c0392b';return;}
     var bk={name:val('b_name'),email:val('b_email'),phone:val('b_phone'),for:val('b_for'),date:val('b_date'),state:val('b_state'),visit:val('b_visit'),concern:val('b_concern')};
-    try{var a=JSON.parse(localStorage.getItem('kairos_bookings')||'[]');a.unshift(Object.assign({at:new Date().toISOString()},bk));localStorage.setItem('kairos_bookings',JSON.stringify(a));}catch(e){}
+    try{var a=JSON.parse(localStorage.getItem('zenzone_bookings')||'[]');a.unshift(Object.assign({at:new Date().toISOString()},bk));localStorage.setItem('zenzone_bookings',JSON.stringify(a));}catch(e){}
     m.style.color='#5E6B3F';m.textContent='Thank you, '+val('b_name').split(' ')[0]+'! Your request is in — our care team will reach out shortly.';
     api('/api/book',bk).catch(function(){});
     setTimeout(closeBook,2600);
@@ -909,7 +909,7 @@
       else offlineLogin(pw,m);
     }).catch(function(){offlineLogin(pw,m);});
   }
-  function offlineLogin(pw,m){ if(pw===(localStorage.getItem('kairos_pw')||'zenzone2026')){AUTH_PW=pw;m.textContent='';openPanel();} else {m.style.color='#c0392b';m.textContent='Incorrect password.';} }
+  function offlineLogin(pw,m){ if(pw===(localStorage.getItem('zenzone_pw')||'zenzone2026')){AUTH_PW=pw;m.textContent='';openPanel();} else {m.style.color='#c0392b';m.textContent='Incorrect password.';} }
   function adminLogout(){AUTH_PW='';showLogin();}
   function fillPanel(){
     var s=STATE;
@@ -969,9 +969,9 @@
     if(nw.length<4)return flash('pwMsg',false,'New password must be at least 4 characters.');
     if(nw!==nw2)return flash('pwMsg',false,'New passwords do not match.');
     api('/api/password',{password:AUTH_PW,newPassword:nw}).then(function(j){
-      if(j.ok){AUTH_PW=nw;try{localStorage.setItem('kairos_pw',nw);}catch(e){} document.getElementById('s_cur').value=document.getElementById('s_new').value=document.getElementById('s_new2').value=''; flash('pwMsg',true,'Password updated for all admins.');}
+      if(j.ok){AUTH_PW=nw;try{localStorage.setItem('zenzone_pw',nw);}catch(e){} document.getElementById('s_cur').value=document.getElementById('s_new').value=document.getElementById('s_new2').value=''; flash('pwMsg',true,'Password updated for all admins.');}
       else flash('pwMsg',false,'Could not update password ('+(j.error||'')+').');
-    }).catch(function(){ try{localStorage.setItem('kairos_pw',nw);}catch(e){} AUTH_PW=nw; flash('pwMsg',true,'Password updated on this device (offline).'); });
+    }).catch(function(){ try{localStorage.setItem('zenzone_pw',nw);}catch(e){} AUTH_PW=nw; flash('pwMsg',true,'Password updated on this device (offline).'); });
   }
   function saveRecovery(){var e=document.getElementById('s_recovery').value.trim();if(!/.+@.+\..+/.test(e))return flash('recMsg',false,'Enter a valid email.');api('/api/recovery',{password:AUTH_PW,email:e}).then(function(j){flash('recMsg',!!j.ok,j.ok?'Recovery email saved.':'Could not save.');}).catch(function(){flash('recMsg',false,'Offline — try again when connected.');});}
 
