@@ -3,471 +3,1089 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ZenZone Psychiatry — Telehealth Psychiatry across California</title>
-<meta name="description" content="ZenZone Psychiatry — compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP. Psychiatric evaluations, medication management, ADHD, anxiety, depression and more. Evening & Saturday telehealth appointments.">
-<meta name="theme-color" content="#3f5c45">
-<meta property="og:title" content="ZenZone Psychiatry — Telehealth Psychiatry across California">
-<meta property="og:description" content="Compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP-BC.">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/main-logo.png">
-<link rel="apple-touch-icon" href="assets/main-logo.png">
+<title>ZenZone Psychiatry</title>
+<meta name="description" content="ZenZone Psychiatry — compassionate psychiatric care and therapy with May Akalemeaku, DNP, PMHNP. Secure telehealth across California.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --sage:#9db89a;--sage2:#bcd2b8;--sage-soft:#e8f0e5;
-    --green:#3f5c45;--green2:#2e4633;--green3:#213a2b;
-    --cream:#f6f4ee;--warm:#faf8f3;--paper:#fff;
-    --ink:#253026;--muted:#5f6b60;--muted2:#8a948a;--line:#e4e8df;--line2:#eef1ea;
-    --gold:#c0a062;--gold-dk:#9a7e46;
-    --serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,Arial,sans-serif;
-    --maxw:1140px;
+    --beige:#F4ECDD; --beige2:#EFE4D0; --cream:#FBF6EC; --paper:#ffffff;
+    --navy:#1E2A4A; --navy2:#2A3A62; --navy-deep:#141d36;
+    --olive:#5E6B3F; --olive2:#77854f; --olive-soft:#E7E7D3;
+    --ink:#2a3042; --mute:#6c7285; --line:#e4ddcc; --gold:#C2A15A;
+    --ff-d:'Fraunces',Georgia,serif; --ff-b:'Inter',system-ui,-apple-system,Arial,sans-serif;
+    color-scheme:light;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}html,body{overflow-x:hidden}
-  body{font-family:var(--sans);color:var(--ink);background:var(--warm);line-height:1.65;-webkit-text-size-adjust:100%}
-  img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
-  h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--green2)}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-  section{padding:66px 0}
-  .center{text-align:center}
-  .eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.24em;font-size:11.5px;font-weight:700;color:var(--gold-dk)}
-  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 24px;border-radius:40px;border:1.6px solid transparent;cursor:pointer;transition:.2s;font-family:var(--sans)}
-  .btn.green{background:var(--green);color:#fff}.btn.green:hover{background:var(--green2)}
-  .btn.ghost{border-color:var(--green);color:var(--green);background:transparent}.btn.ghost:hover{background:var(--sage-soft)}
-  .btn.light{border-color:rgba(255,255,255,.8);color:#fff;background:transparent}.btn.light:hover{background:rgba(255,255,255,.14)}
-  .btn.gold{background:linear-gradient(135deg,var(--gold),var(--gold-dk));color:#2a2213}
-  /* top bar */
-  .topbar{background:var(--green2);color:#dfe8dc;font-size:13px}
-  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:7px;flex-wrap:wrap}
-  .topbar a{color:#fff;font-weight:600}.topbar .tb-r{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-  /* nav */
-  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:84px}
-  .brandlogo{height:52px;width:auto}
-  .nav-links{display:flex;align-items:center;gap:24px}
-  .nav-links a{font-size:14.5px;font-weight:600;color:var(--green2)}
-  .nav-links a:hover{color:var(--gold-dk)}
-  .nav-toggle{display:none;background:none;border:none;font-size:25px;color:var(--green);cursor:pointer}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--beige);color:var(--ink);font-family:var(--ff-b);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{font-family:var(--ff-d);color:var(--navy);font-weight:600;line-height:1.12;margin:0}
+  a{color:var(--navy);text-decoration:none}
+  p{margin:0 0 14px}
+  .wrap{max-width:1140px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);background:var(--olive-soft);padding:7px 14px;border-radius:40px}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;border-radius:40px;padding:13px 26px;cursor:pointer;border:0;transition:.18s;font-family:var(--ff-b);min-height:48px}
+  .btn-olive{background:var(--olive);color:#fff}.btn-olive:hover{background:var(--olive2)}
+  .btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy2)}
+  .btn-ghost{background:transparent;border:1.6px solid rgba(255,255,255,.45);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-outline{background:#fff;border:1.6px solid var(--line);color:var(--navy)}.btn-outline:hover{border-color:var(--olive);color:var(--olive)}
+
+  /* logo mark */
+  .mark{width:72px;height:56px;flex:none}
+  .mark svg,.mark img{width:100%;height:100%;object-fit:contain;display:block}
+  @media(max-width:640px){.mark{width:62px;height:48px}}
+
+  /* top ticker reel (like gracebridgepsychiatry.com) */
+  .ticker{background:var(--navy);overflow:hidden;white-space:nowrap}
+  .ticker-track{display:inline-flex;align-items:center;animation:tick 32s linear infinite;will-change:transform}
+  .ticker:hover .ticker-track{animation-play-state:paused}
+  .ticker .it{color:#F6EFDF;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 0;flex:none}
+  .ticker .it .g{color:var(--gold)}
+  .ticker .dot{color:var(--gold);margin:0 18px;flex:none;font-size:13px;line-height:1}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(max-width:640px){.ticker .it{font-size:11px}.ticker .dot{margin:0 14px}}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(244,236,221,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand b{font-family:var(--ff-d);color:var(--navy);font-size:19px;display:block;line-height:1.05;font-weight:600;letter-spacing:.02em}
+  .brand span{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);font-weight:600}
+  nav.links{display:flex;gap:24px;align-items:center}
+  nav.links a{font-size:14.5px;font-weight:500;color:var(--ink)}
+  nav.links a:hover{color:var(--olive)}
+  .navcta{display:flex;align-items:center;gap:14px}
+  .navcta .ph{font-size:12px;color:var(--mute);text-align:right}
+  .navcta .ph b{display:block;color:var(--navy);font-size:15px;font-family:var(--ff-b)}
+  .burger{display:none;flex-direction:column;gap:5px;background:0;border:0;cursor:pointer;padding:8px}
+  .burger span{width:24px;height:2.4px;background:var(--navy);border-radius:2px}
+  .mobmenu{display:none;flex-direction:column;gap:4px;padding:10px 22px 18px;background:var(--cream);border-bottom:1px solid var(--line)}
+  .mobmenu a{padding:11px 0;font-size:16px;border-bottom:1px solid var(--line)}
+  .mobmenu.open{display:flex}
+
   /* hero */
-  .hero{position:relative;background:linear-gradient(160deg,#30473a 0%,#263a2e 60%,#1d2f24 100%);color:#fff;overflow:hidden}
-  .hero-bg{position:absolute;inset:0;background:url('https://images.pexels.com/photos/4098224/pexels-photo-4098224.jpeg?auto=compress&cs=tinysrgb&w=1400') center 30%/cover;opacity:.17}
-  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding-block:72px}
-  .hero .eyebrow{color:var(--sage2)}
-  .hero h1{color:#fff;font-size:clamp(32px,5vw,52px);margin:14px 0 14px;line-height:1.06}
-  .hero p.lede{color:#e7efe4;font-size:17.5px;max-width:40ch;margin-bottom:26px}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-  .hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:26px 26px;backdrop-filter:blur(4px)}
-  .hero-card h3{color:#fff;font-size:21px;margin-bottom:6px}
-  .hero-card p{color:#dbe6d8;font-size:14.5px;margin-bottom:16px}
-  .hero-card .row{display:flex;flex-direction:column;gap:9px}
-  .hero-card .row a{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:15px}
-  .hero-card .ic{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;flex:none}
-  /* stats */
-  .stats{background:var(--sage-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-block:24px}
-  .stat{display:flex;align-items:center;gap:12px}
-  .stat .si{font-size:22px}
-  .stat b{font-family:var(--serif);font-size:18px;color:var(--green2);display:block;line-height:1.1}
-  .stat em{font-style:normal;font-size:12.5px;color:var(--muted);font-weight:600}
-  /* generic section head */
-  .sec-h{text-align:center;max-width:62ch;margin:0 auto 34px}
-  .sec-h h2{font-size:clamp(26px,3.6vw,38px);margin:8px 0 12px}
-  .sec-h p{color:var(--muted);font-size:16.5px}
-  /* about */
-  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
-  .about-photo{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(45,70,51,.18);background:var(--sage-soft);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
-  .about-photo img{width:100%;height:100%;object-fit:cover}
-  .about-photo .ph{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--green);padding:26px;text-align:center}
-  .about-photo .ph img{width:160px;height:auto}
-  .about h2{font-size:clamp(25px,3.4vw,34px)}
-  .about .creds{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
-  .chip{background:#fff;border:1px solid var(--line);color:var(--green);font-size:13px;font-weight:600;padding:7px 14px;border-radius:30px}
-  .about p{color:var(--muted);margin-bottom:12px;font-size:15.5px}
-  /* services */
-  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .svc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;transition:.25s}
-  .svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(45,70,51,.12);border-color:var(--sage)}
-  .svc .ic{width:46px;height:46px;border-radius:12px;background:var(--sage-soft);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
-  .svc h3{font-size:18.5px;color:var(--green2);margin-bottom:6px}
-  .svc p{color:var(--muted);font-size:14px}
-  /* conditions */
-  .cond-bg{background:var(--sage-soft)}
-  .cond{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:60ch;margin:0 auto}
-  .cond span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:9px 17px;font-size:14px;font-weight:600;color:var(--green2)}
-  /* rates */
-  .rates-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
-  table.rates{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  table.rates th{background:var(--green);color:#fff;text-align:left;padding:13px 16px;font-family:var(--sans);font-size:13px;letter-spacing:.02em}
-  table.rates td{padding:13px 16px;border-bottom:1px solid var(--line2);font-size:14.5px;color:var(--ink)}
-  table.rates td .svc-n{font-weight:600;color:var(--green2)}
-  table.rates td .fee{font-family:var(--serif);font-size:19px;color:var(--green);font-weight:600}
-  table.rates tr:last-child td{border-bottom:none}
-  .pay-card{background:var(--green2);color:#fff;border-radius:16px;padding:26px 24px}
-  .pay-card h3{color:#fff;font-size:20px;margin-bottom:8px}
-  .pay-card p{color:#cfe0cc;font-size:14px;margin-bottom:14px}
-  .pay-card .ways{display:flex;gap:10px;flex-wrap:wrap}
-  .pay-card .ways span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:7px 15px;font-size:13px;font-weight:600}
-  /* insurance */
-  .ins-grid{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;max-width:70ch;margin:0 auto}
-  .ins-grid span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 15px;font-size:13.5px;font-weight:600;color:var(--green2)}
-  /* faq */
-  .faq-wrap{max-width:780px;margin:0 auto}
-  .faq{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-  .faq summary{list-style:none;cursor:pointer;padding:18px 20px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-weight:600;color:var(--green2);font-size:16px}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary .pm{flex:none;width:24px;height:24px;border-radius:50%;background:var(--sage-soft);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:18px;transition:.2s}
-  .faq[open] summary .pm{transform:rotate(45deg)}
-  .faq .ans{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
-  /* booking band */
-  .book-band{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;text-align:center}
-  .book-band h2{color:#fff}
-  .book-band p{color:#d4e2d0;max-width:52ch;margin:12px auto 22px}
-  .book-band .zoc{display:inline-flex;align-items:center;gap:10px}
+  .hero{background:radial-gradient(90% 120% at 82% 0%,var(--navy2) 0%,var(--navy) 52%,var(--navy-deep) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 15% 90%,rgba(94,107,63,.35),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:58px 22px 68px;position:relative;z-index:1}
+  .hero h1{color:#fff;font-size:clamp(34px,5vw,56px);margin:16px 0 16px}
+  .hero h1 em{font-style:italic;color:#d8d0ae;font-weight:500}
+  .hero p.lead{color:#d7dcea;font-size:18px;max-width:52ch;margin:0 0 24px}
+  .hero .eyebrow{color:#dfe5c4;background:rgba(119,133,79,.3)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .songhint{display:inline-flex;align-items:center;gap:9px;margin-top:18px;background:rgba(194,161,90,.16);border:1px solid rgba(194,161,90,.4);color:#f0e6cb;font-size:13px;font-weight:500;padding:9px 15px;border-radius:40px;cursor:pointer}
+  .eq{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+  .eq i{width:3px;background:var(--gold);border-radius:2px;height:5px;animation:eq 1s ease-in-out infinite}
+  .eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.1s}
+  @keyframes eq{0%,100%{height:4px}50%{height:14px}}
+  .trust{display:flex;gap:30px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+  .trust b{font-family:var(--ff-d);font-size:17px;color:#fff;display:block}
+  .trust span{font-size:12.5px;color:#aab2c9}
+  .portrait{position:relative}
+  .frame{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(10,16,34,.45);border:1px solid rgba(255,255,255,.12);aspect-ratio:1/1;background:#0d1530}
+  .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+  .frame img.on{opacity:1}
+  .cap{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(20,29,54,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 16px}
+  .cap b{font-family:var(--ff-d);color:#fff;font-size:15px;display:block}.cap span{color:#c7cee0;font-size:12px}
+
+  .sec{padding:70px 0}
+  .sec.cream{background:var(--cream)}
+  .sec.beige2{background:var(--beige2)}
+  .sec.navy{background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff}
+  .head{max-width:680px;margin:0 auto 40px;text-align:center}
+  .head .k{color:var(--olive);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px}
+  .sec.navy .head .k{color:var(--gold)}
+  .head h2{font-size:clamp(27px,3.6vw,40px);margin:10px 0 10px}
+  .sec.navy .head h2{color:#fff}
+  .head p{color:var(--mute);font-size:16px;margin:0}
+  .sec.navy .head p{color:#c7cee0}
+
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:center}
+  .about .ph{border-radius:20px;overflow:hidden;box-shadow:0 22px 44px rgba(30,42,74,.14);border:1px solid var(--line);aspect-ratio:4/5}
+  .about .ph img{width:100%;height:100%;object-fit:cover}
+  .about h2{font-size:clamp(26px,3.4vw,38px);margin:12px 0 14px}
+  .about p{color:#434a5e}
+  .mission{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:18px;padding:26px 30px;margin-top:22px}
+  .mission h4{color:#dfe5c4;font-family:var(--ff-b);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
+  .mission p{color:#e7eaf3;font-family:var(--ff-d);font-size:19px;font-style:italic;line-height:1.5;margin:0}
+
+  /* provider */
+  .prov{display:grid;grid-template-columns:.8fr 1.2fr;gap:46px;align-items:center}
+  .pv-photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,var(--olive-soft),var(--beige2));border:1px solid var(--line);box-shadow:0 22px 44px rgba(30,42,74,.14);display:grid;place-items:center}
+  .pv-photo img{width:100%;height:100%;object-fit:cover}
+  .pv-mono{font-family:var(--ff-d);font-size:92px;color:var(--olive);letter-spacing:.04em}
+  .pv-badge{position:absolute;left:14px;bottom:14px;background:rgba(20,29,54,.82);color:#fff;border-radius:12px;padding:9px 14px;backdrop-filter:blur(4px)}
+  .pv-badge b{font-family:var(--ff-d);font-size:15px;display:block}.pv-badge span{font-size:11.5px;color:#dfe5c4}
+  .prov h2{font-size:clamp(26px,3.4vw,38px);margin:12px 0 6px}
+  .prov .cred{color:var(--olive);font-weight:700;font-size:14px;letter-spacing:.04em;margin-bottom:14px}
+  .prov p{color:#434a5e}
+  .pv-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+  .pv-tags span{background:var(--paper);border:1px solid var(--line);color:var(--navy);font-weight:600;font-size:13px;padding:6px 13px;border-radius:40px}
+
+  .values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .value{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 20px;text-align:center}
+  .value .ic{width:52px;height:52px;border-radius:14px;background:var(--olive-soft);display:grid;place-items:center;margin:0 auto 14px}
+  .value .ic svg{width:26px;height:26px;stroke:var(--olive)}
+  .value b{font-family:var(--ff-d);color:var(--navy);font-size:20px;display:block;margin-bottom:5px}
+  .value span{font-size:15px;color:var(--mute)}
+
+  .svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 24px;transition:.2s}
+  .svc:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(30,42,74,.1);border-color:var(--olive-soft)}
+  .svc .ic{width:56px;height:56px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+  .svc .ic svg{width:28px;height:28px;stroke:#fff}
+  .svc h3{font-size:19px;margin-bottom:8px}
+  .svc p{color:var(--mute);font-size:14.5px;margin:0}
+
+  /* reels */
+  .reel{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+  .reel-track{display:flex;gap:18px;width:max-content;will-change:transform}
+  .reel.r1 .reel-track{animation:scrollL 46s linear infinite}
+  .reel.r2 .reel-track{animation:scrollL 54s linear infinite}
+  .reel:hover .reel-track{animation-play-state:paused}
+  @keyframes scrollL{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .rcard{position:relative;width:258px;height:338px;border-radius:18px;overflow:hidden;flex:none;box-shadow:0 16px 34px rgba(20,29,54,.16);background:#1b2440}
+  .rcard img{width:100%;height:100%;object-fit:cover}
+.rcard.soon img{filter:grayscale(.32) brightness(.9)}
+  .rcard .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,29,54,.9) 6%,rgba(20,29,54,.1) 58%,rgba(20,29,54,.4))}
+  .rcard.olive .ov{background:linear-gradient(to top,rgba(39,46,26,.92) 6%,rgba(94,107,63,.12) 58%,rgba(39,46,26,.35))}
+  .rcard .lab{position:absolute;left:16px;right:16px;bottom:15px;color:#fff;z-index:1}
+  .rcard .lab b{font-family:var(--ff-d);font-size:27px;display:block;line-height:1.12;font-weight:600}
+  .rcard .lab span{font-size:13.5px;color:#e7ebd6;display:block;margin-top:4px}
+  @media (max-width:640px){ .rcard .lab b{font-size:23px} }
+  .rcard .pin{position:absolute;top:12px;left:12px;z-index:1;display:inline-flex;align-items:center;gap:6px;background:rgba(194,161,90,.95);color:#1b2440;font-weight:700;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;padding:5px 10px;border-radius:30px}
+  .rcard.olive .pin{background:rgba(231,231,211,.95);color:#2e361e}
+  .rcard .pin svg{width:12px;height:12px}
+  .reelnote{text-align:center;color:var(--mute);font-size:13px;margin:22px auto 0;max-width:560px}
+  .sec.navy .reelnote{color:#aab2c9}
+
+  .ins{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 28px}
+  .panel h3{font-size:21px;margin-bottom:10px}
+  .panel p{color:var(--mute);font-size:14.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{background:var(--olive-soft);color:var(--olive);font-weight:600;font-size:13px;padding:7px 14px;border-radius:40px}
+  .pay-list{list-style:none;margin:14px 0 0;padding:0}
+  .pay-list li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:14.5px;color:#434a5e}
+  .pay-list svg{width:20px;height:20px;stroke:var(--olive);flex:none}
+  /* self-pay checkout */
+  .sp-item{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .sp-item:first-child{border-top:0}
+  .sp-main b{display:block;color:var(--navy);font-weight:600;font-size:15.5px}
+  .sp-main span{font-size:12.5px;color:var(--mute)}
+  .sp-right{display:flex;align-items:center;gap:14px;flex:none}
+  .sp-price{font-family:var(--ff-d);font-weight:700;color:var(--navy);font-size:20px}
+  .sp-pay{padding:9px 16px;font-size:13.5px;min-height:auto;border-radius:30px}
+  .sp-note{font-size:12px;color:var(--mute);margin-top:12px;display:flex;align-items:center;gap:7px;line-height:1.4}
+  .paybox{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+  .paybox .pb-h{font-weight:600;color:var(--navy);margin-bottom:8px;font-size:14.5px}
+  .paybanner{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:200;background:#1E2A4A;color:#fff;padding:14px 20px;border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.32);font-weight:600;font-size:14px;max-width:92vw;text-align:center}
+  .paybanner.err{background:#8a3b2e}
+  @media(max-width:480px){.sp-item{flex-direction:column;align-items:flex-start;gap:8px}.sp-right{width:100%;justify-content:space-between}}
+
+  /* song */
+  .song{background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff;position:relative;overflow:hidden}
+  .song::after{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:160%;background:radial-gradient(circle,rgba(194,161,90,.16),transparent 60%);pointer-events:none}
+  .song .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:46px;align-items:center;max-width:760px}
+  .song .k{color:var(--gold);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px}
+  .song h2{color:#fff;font-size:clamp(28px,4vw,44px);margin:10px 0 12px}
+  .song p.intro{color:#c7cee0;font-size:16px;max-width:44ch}
+  .player{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px 20px;margin-top:22px}
+  .player .pl-row{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+  .player .disc{width:46px;height:46px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+  .player .disc svg{width:22px;height:22px;fill:var(--navy-deep)}
+  .player .pl-row b{font-family:var(--ff-d);font-size:16px;color:#fff;display:block}
+  .player .pl-row span{font-size:12px;color:#aab2c9}
+  .player audio{width:100%;height:40px}
+  .lyrics{background:rgba(251,246,236,.97);border-radius:18px;padding:30px 32px;box-shadow:0 24px 50px rgba(10,16,34,.4)}
+  .lyrics .ly-k{color:var(--olive);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:11.5px}
+  .lyrics h3{font-family:var(--ff-d);color:var(--navy);font-size:24px;margin:6px 0 16px}
+  .lyrics .verse{font-family:var(--ff-d);color:#333a4d;font-size:16.5px;line-height:1.7;margin:0 0 16px;white-space:pre-line}
+  .lyrics .chorus{color:var(--navy);font-weight:600;font-style:italic}
+
   /* contact */
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
-  .contact-info .item{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
-  .contact-info .ic{width:42px;height:42px;border-radius:12px;background:var(--sage-soft);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
-  .contact-info .item b{display:block;color:var(--green2);font-family:var(--serif);font-size:16px}
-  .contact-info .item span{color:var(--muted);font-size:14.5px}
-  form .field{margin-bottom:14px}
-  form label{display:block;font-size:13px;font-weight:600;color:var(--green2);margin-bottom:5px}
-  form input,form textarea,form select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
-  form input:focus,form textarea:focus{outline:none;border-color:var(--sage)}
-  .note{font-size:12.5px;color:var(--muted2)}
-  /* footer */
-  footer{background:var(--green3);color:#c8d6c4;padding:50px 0 26px}
-  footer .fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
-  footer img{height:54px;width:auto;background:#fff;border-radius:12px;padding:8px}
-  footer h4{font-family:var(--serif);color:#fff;font-size:18px;margin-bottom:12px}
-  footer a{color:#c8d6c4;font-size:14px;line-height:2}footer a:hover{color:#fff}
-  .crisis{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 16px;font-size:13px;color:#dbe6d7;margin-top:22px}
-  .copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:12.5px;color:#9db89a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:var(--green2);color:#fff;padding:12px 20px;border-radius:30px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:200}
-  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-  @media(max-width:900px){
-    .hero .wrap,.about-grid,.rates-grid,.contact-grid{grid-template-columns:1fr}
-    .svc-grid{grid-template-columns:1fr 1fr}
-    .stats .wrap{grid-template-columns:1fr 1fr}
-    footer .fgrid{grid-template-columns:1fr}
-    .nav-links{position:fixed;inset:84px 0 auto 0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);display:none;padding:8px 0}
-    .nav-links.open{display:flex}.nav-links a{width:100%;padding:14px 22px;border-top:1px solid var(--line2)}
-    .nav-links .btn{margin:12px 22px}
-    .nav-toggle{display:block}
+  .cinfo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .ci-list{display:grid;gap:16px}
+  .ci{display:flex;gap:16px;align-items:flex-start}
+  .ci .ic{width:46px;height:46px;border-radius:12px;background:var(--navy);display:grid;place-items:center;flex:none}
+  .ci .ic svg{width:22px;height:22px;stroke:#fff}
+  .ci b{display:block;color:var(--navy);font-family:var(--ff-d);font-size:16px}
+  .ci span,.ci a{color:#434a5e;font-size:14.5px}
+  .qrcard{display:flex;gap:18px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:20px}
+  .qrcard img{width:108px;height:108px;border-radius:10px;flex:none;border:1px solid var(--line)}
+  .qrcard b{font-family:var(--ff-d);color:var(--navy);font-size:17px;display:block}
+  .qrcard span{color:var(--mute);font-size:13px}
+  .cta-band{background:linear-gradient(135deg,var(--olive),var(--olive2));color:#fff;border-radius:22px;padding:40px 36px;text-align:center}
+  .cta-band h3{color:#fff;font-size:26px;margin-bottom:8px}
+  .cta-band p{color:#f0f2e4;margin-bottom:20px}
+
+  footer{background:var(--navy-deep);color:#c7cee0;padding:50px 0 26px}
+  footer .grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+  footer .brand b{color:#fff}
+  footer .brand span{color:var(--gold)}
+  footer h4{color:#fff;font-family:var(--ff-b);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
+  footer a{color:#c7cee0;display:block;font-size:14px;margin-bottom:8px}
+  footer a:hover{color:var(--gold)}
+  .crisis{background:rgba(194,161,90,.14);border:1px solid rgba(194,161,90,.3);border-radius:12px;padding:14px 18px;margin:26px 0 0;font-size:13.5px;color:#e8ddc3}
+  .crisis b{color:var(--gold)}
+  .foot-base{border-top:1px solid rgba(255,255,255,.1);margin-top:24px;padding-top:18px;font-size:12.5px;color:#8a92ab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center}
+  .foot-base a{color:#8a92ab;display:inline;margin:0}
+  .foot-base a:hover{color:var(--gold)}
+
+  /* floating player */
+  .fplayer{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:80;display:flex;align-items:center;gap:10px;background:rgba(20,29,54,.95);color:#fff;border:1px solid rgba(194,161,90,.4);border-radius:40px;padding:8px 16px 8px 8px;box-shadow:0 14px 34px rgba(10,16,34,.4);cursor:pointer;transition:.2s}
+  .fplayer:hover{transform:translateY(-2px)}
+  .fplayer .fbtn{width:40px;height:40px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}
+  .fplayer .fbtn svg{width:20px;height:20px;fill:var(--navy-deep)}
+  .fplayer .ftx b{font-family:var(--ff-d);font-size:13.5px;display:block;line-height:1.1}
+  .fplayer .ftx span{font-size:11px;color:#c7cee0}
+  .fplayer .eq{display:none;margin-left:2px;height:16px}
+  .fplayer.on .eq{display:inline-flex}
+
+  /* chatbot */
+  .chatfab{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));z-index:82;display:inline-flex;align-items:center;gap:9px;background:var(--olive);color:#fff;border:0;border-radius:40px;padding:12px 18px 12px 15px;box-shadow:0 14px 34px rgba(20,29,54,.3);cursor:pointer;font-family:var(--ff-b);font-weight:600;font-size:14px}
+  .chatfab:hover{background:var(--olive2)}
+  .chatfab svg{width:20px;height:20px;fill:#fff}
+  .chatfab.hide{display:none}
+  .chatwin{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:calc(14px + env(safe-area-inset-bottom));z-index:96;width:360px;max-width:calc(100vw - 28px);height:540px;max-height:calc(100vh - 100px);background:var(--cream);border-radius:18px;box-shadow:0 30px 70px rgba(10,16,34,.45);display:none;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+  .chatwin.open{display:flex}
+  .chathead{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:14px 16px;display:flex;align-items:center;gap:11px;flex:none}
+  .chathead .mk{width:36px;height:36px;flex:none}
+  .chathead b{font-family:var(--ff-d);font-size:16px;display:block;line-height:1.1}
+  .chathead small{font-size:11.5px;color:#c7cee0}
+  .chathead .cx{margin-left:auto;background:rgba(255,255,255,.16);border:0;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:15px}
+  .chatbody{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:9px}
+  .cmsg{max-width:84%;padding:10px 13px;border-radius:14px;font-size:13.8px;line-height:1.5}
+  .cmsg.bot{background:#fff;border:1px solid var(--line);color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}
+  .cmsg.user{background:var(--navy);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+  .cchips{display:flex;flex-wrap:wrap;gap:7px;margin-top:3px}
+  .cchip{background:var(--olive-soft);color:var(--olive);border:0;font-weight:600;font-size:12.5px;padding:7px 12px;border-radius:30px;cursor:pointer;font-family:var(--ff-b)}
+  .cchip:hover{background:var(--olive);color:#fff}
+  .cgate{padding:14px 16px 10px;border-top:1px solid var(--line);background:#fff;flex:none}
+  .cgate .field{margin-bottom:8px}
+  .cnote{font-size:11px;color:var(--mute);text-align:center;padding:10px 16px 0}
+  .cinput{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff;flex:none}
+  .cinput input{flex:1}
+  .cinput button{background:var(--olive);color:#fff;border:0;border-radius:10px;padding:0 16px;cursor:pointer;font-weight:600;font-family:var(--ff-b)}
+
+  /* modal + admin shared */
+  .ov-bg{position:fixed;inset:0;background:rgba(20,29,54,.6);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;padding:24px 16px;z-index:100;overflow:auto}
+  .ov-bg.open{display:flex}
+  .card-modal{background:var(--cream);border-radius:20px;max-width:540px;width:100%;padding:28px;position:relative;box-shadow:0 30px 70px rgba(10,16,34,.4)}
+  .card-modal.wide{max-width:680px}
+  .card-modal h3{font-size:23px;margin-bottom:4px}
+  .card-modal .sub{color:var(--mute);font-size:14px;margin-bottom:16px}
+  .card-modal .x{position:absolute;right:16px;top:14px;width:36px;height:36px;border-radius:50%;border:0;background:var(--beige2);color:var(--navy);font-size:20px;cursor:pointer}
+  .field{margin-bottom:12px}
+  label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:5px}
+  input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:16px;font-family:var(--ff-b);background:#fff;color:var(--ink)}
+  .row2{display:flex;gap:10px;flex-wrap:wrap}.row2 .field{flex:1;min-width:140px}
+  .msg{font-size:13.5px;font-weight:600;margin-top:8px;min-height:18px}
+  .link{color:var(--olive);font-weight:600;font-size:13.5px;cursor:pointer;display:inline-block;margin-top:10px}
+
+  /* admin */
+  .tabs{display:flex;gap:6px;background:var(--beige2);border-radius:12px;padding:5px;margin-bottom:18px;flex-wrap:wrap}
+  .tabs button{flex:1;min-width:90px;border:0;background:transparent;padding:10px 8px;border-radius:9px;font-weight:600;font-size:13.5px;color:var(--navy);cursor:pointer;font-family:var(--ff-b)}
+  .tabs button.active{background:#fff;box-shadow:0 2px 8px rgba(30,42,74,.08)}
+  .tabpane{display:none}.tabpane.active{display:block}
+  .admNote{background:rgba(194,161,90,.12);border:1px solid rgba(194,161,90,.35);border-radius:10px;padding:10px 12px;font-size:12.5px;color:#7a6322;margin-bottom:14px}
+  .photorow{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:#fff}
+  .photorow img{width:56px;height:56px;border-radius:9px;object-fit:cover;flex:none;background:var(--olive-soft)}
+  .photorow .pr-main{flex:1;min-width:0}
+  .photorow .pr-main b{font-size:14px;color:var(--navy);font-family:var(--ff-b);display:block}
+  .photorow .pr-main span{font-size:12px;color:var(--mute)}
+  .photorow label.up{margin:0;background:var(--navy);color:#fff;font-weight:600;font-size:12.5px;padding:9px 12px;border-radius:9px;cursor:pointer;white-space:nowrap}
+  .photorow input[type=file]{display:none}
+  .admSub{font-weight:700;color:var(--navy);font-family:var(--ff-d);font-size:16px;margin:14px 0 8px}
+  .rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:6px 0 10px}
+  .rstat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+  .rstat b{font-family:var(--ff-d);color:var(--navy);font-size:22px;display:block;line-height:1.1}
+  .rstat span{font-size:10px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+  .rchart{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+  .rbars{display:flex;align-items:flex-end;gap:4px;height:92px}
+  .rbar{flex:1;background:var(--olive);border-radius:3px 3px 0 0;min-height:2px}
+  .rbar.hi{background:var(--gold)}
+  .rlabels{display:flex;gap:4px;margin-top:5px}
+  .rlabels span{flex:1;text-align:center;font-size:9px;color:var(--mute)}
+  .leadrow{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px;background:#fff}
+  .leadrow .src{font-size:10px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+  .leadrow .src.Chat{background:var(--olive-soft);color:var(--olive)}
+  .leadrow .src.Booking{background:rgba(194,161,90,.2);color:#8a6d1e}
+
+  @media(max-width:980px){
+    nav.links,.navcta .ph{display:none}.burger{display:flex}
+    .hero .wrap{grid-template-columns:1fr;gap:28px;padding:44px 22px 52px}
+    .portrait{order:-1}
+    .about,.prov,.song .wrap,.cinfo{grid-template-columns:1fr;gap:28px}
+    .prov .pv-photo{max-width:320px}
+    .values{grid-template-columns:repeat(2,1fr)}
+    .svcs{grid-template-columns:repeat(2,1fr)}
+    .ins{grid-template-columns:1fr}
+    footer .grid{grid-template-columns:1fr 1fr}
   }
-  @media(max-width:560px){.svc-grid{grid-template-columns:1fr}.stats .wrap{grid-template-columns:1fr 1fr}section{padding:48px 0}}
+  @media(max-width:560px){
+    .sec{padding:52px 0}
+    .svcs,.values{grid-template-columns:1fr}
+    .trust{gap:20px}
+    .hero h1{font-size:clamp(30px,8vw,40px)}
+    footer .grid{grid-template-columns:1fr}
+    .cta .btn{flex:1 1 auto;justify-content:center}
+    .rcard{width:220px;height:300px}
+    .fplayer .ftx{display:none}
+    .rstats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (prefers-reduced-motion: reduce){ .reel-track{animation:none!important} .eq i{animation:none;height:9px} }
+  /* Clinician shown as a tab: hidden on the homepage scroll, revealed when "Clinician" is tapped */
+  #provider{display:none}
+  #provider.show{display:block}
+  #song{display:none}
+  #song.show{display:block}
+  .fplayer{display:none!important}
 </style>
 </head>
 <body>
 
-<!-- TOP BAR -->
-<div class="topbar"><div class="wrap">
-  <span>🌿 Compassionate telepsychiatry across California · Evening &amp; Saturday appointments</span>
-  <div class="tb-r">
-    <a id="tbPhone" href="tel:+19092884915">📞 (909) 288-4915</a>
-    <a id="tbEmail" href="mailto:info@zenzonepsychiatry.com">✉ info@zenzonepsychiatry.com</a>
-  </div>
-</div></div>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickTrack"></div>
+</div>
+<script>
+  (function(){
+    var items=['Compassionate Care','Empathetic Guidance','Evidence‑Based Treatment','Personalized Healing',
+      'Child, Teen &amp; Adult Psychiatry','Evening &amp; Saturday Appointments',
+      'Telehealth Psychiatry in <span class="g">California</span>','Same‑Week Appointments','A Calmer Mind, Right When You Need It'];
+    var seg=items.map(function(t){return '<span class="it">'+t+'</span><span class="dot">•</span>';}).join('');
+    document.getElementById('tickTrack').innerHTML=seg+seg;
+  })();
+</script>
 
-<!-- NAV -->
-<header class="nav"><div class="wrap nav-in">
-  <a href="#top" aria-label="ZenZone Psychiatry home"><img src="assets/main-logo.png" alt="ZenZone Psychiatry" class="brandlogo"></a>
-  <nav class="nav-links" id="navLinks">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#rates">Rates</a>
-    <a href="#insurance">Insurance</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
-    <a href="#" class="btn green" id="navBook">Book Now</a>
-  </nav>
-  <button class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
-</div></header>
-
-<!-- HERO -->
-<section class="hero" id="top"><div class="hero-bg" id="heroBg"></div><div class="wrap">
-  <div>
-    <span class="eyebrow">Telehealth Psychiatry · All of California</span>
-    <h1>Precision-driven care for a calmer mind.</h1>
-    <p class="lede">At ZenZone Psychiatry, compassionate, evidence-based telepsychiatry meets you where you are — with clear diagnoses, thoughtful medication management and care built around you.</p>
-    <div class="hero-cta">
-      <a href="#" class="btn gold" id="heroBook">Book an appointment</a>
-      <a href="#" class="btn light" id="heroCall">Call (909) 288-4915</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark" id="brandMark" style="width:168px;height:44px"></span>
+    </a>
+    <nav class="links">
+      <a href="#about">About</a><a href="#provider" onclick="showClinician(event)">Clinician</a><a href="#services">Services</a><a href="#conditions">We Treat</a><a href="#coverage">Where We Care</a><a href="#contact">Contact</a><a href="#" onclick="openBook();return false" style="color:var(--olive);font-weight:700">Book</a>
+    </nav>
+    <div class="navcta">
+      <div class="ph">Call us<br><b class="j-phone">(909) 288-4915</b></div>
+      <button class="btn btn-olive" onclick="openBook()">Book now</button>
+      <button class="burger" onclick="document.getElementById('mob').classList.toggle('open')"><span></span><span></span><span></span></button>
     </div>
   </div>
-  <div class="hero-card">
-    <h3>Start when you're ready</h3>
-    <p>Secure video visits from anywhere in California. New patients welcome.</p>
-    <div class="row">
-      <a href="#" id="hcBook"><span class="ic">🗓️</span> Book online (Zocdoc)</a>
-      <a id="hcPhone" href="tel:+19092884915"><span class="ic">📞</span> (909) 288-4915</a>
-      <a id="hcEmail" href="mailto:info@zenzonepsychiatry.com"><span class="ic">✉️</span> info@zenzonepsychiatry.com</a>
-    </div>
+  <div class="mobmenu" id="mob">
+    <a href="#about" onclick="closeMob()">About</a><a href="#provider" onclick="closeMob();showClinician(event)">Clinician</a><a href="#services" onclick="closeMob()">Services</a><a href="#conditions" onclick="closeMob()">We Treat</a><a href="#coverage" onclick="closeMob()">Where We Care</a><a href="#contact" onclick="closeMob()">Contact</a>
+    <a href="#" onclick="closeMob();openBook();return false" style="color:var(--olive);font-weight:700">Book now →</a>
   </div>
-</div></section>
+</header>
 
-<!-- STATS -->
-<div class="stats"><div class="wrap">
-  <div class="stat"><span class="si">💻</span><div><b>100% Telehealth</b><em>Secure video visits</em></div></div>
-  <div class="stat"><span class="si">🌙</span><div><b>Evening &amp; Saturday</b><em>Flexible scheduling</em></div></div>
-  <div class="stat"><span class="si">🎓</span><div><b>DNP, PMHNP</b><em>Board-certified provider</em></div></div>
-  <div class="stat"><span class="si">📍</span><div><b>All of California</b><em>Statewide telehealth</em></div></div>
-</div></div>
-
-<!-- ABOUT -->
-<section id="about"><div class="wrap about-grid about">
-  <div class="about-photo"><div class="ph" id="aboutPhoto">
-    <img src="assets/main-logo.png" alt="ZenZone Psychiatry">
-    <div style="font-family:var(--serif);font-size:20px;color:var(--green2)">May Akalemeaku, DNP</div>
-    <div style="font-size:13px;color:var(--muted);font-weight:600">PMHNP · MSN</div>
-  </div></div>
-  <div>
-    <span class="eyebrow">About the Provider</span>
-    <h2 id="provName">Meet May Akalemeaku, DNP, PMHNP, MSN</h2>
-    <div class="creds">
-      <span class="chip">Doctor of Nursing Practice</span>
-      <span class="chip">Board-certified PMHNP</span>
-      <span class="chip">MSN · Psychiatric Mental Health</span>
-      <span class="chip">Lifespan care</span>
-    </div>
-    <div id="provBio">
-      <p>A doctorally prepared, board-certified Psychiatric Mental Health Nurse Practitioner, I bring decades of service and compassion to every visit. Before nursing, I spent 24 years as a special education teacher, supporting students with learning disabilities, ADHD, autism and complex behavioral needs — experiences that taught me patience, empathy and the importance of caring for the whole person, not just a diagnosis.</p>
-      <p>I earned my BSN, then an MSN specializing in Psychiatric Mental Health, and completed my Doctor of Nursing Practice (DNP) at Walden University. My clinical experience spans inpatient behavioral and outpatient psychiatric settings — caring for people with depression, anxiety, mood disorders, psychosis, trauma and other complex concerns across the lifespan.</p>
-      <p>At ZenZone Psychiatry, my mission is to make mental health care safe, accessible, compassionate and personalized. Together, we'll build a treatment plan that aligns with your goals, supports your healing and strengthens your resilience for long-term well-being.</p>
-    </div>
-    <a href="#" class="btn green" id="aboutBook" style="margin-top:6px">Schedule with May</a>
-  </div>
-</div></section>
-
-<!-- SERVICES -->
-<section id="services" style="background:var(--cream)"><div class="wrap">
-  <div class="sec-h">
-    <span class="eyebrow">How we help</span>
-    <h2>Our services</h2>
-    <p>Evidence-based telehealth psychiatry with structured clinical guidance for individuals and families across California.</p>
-  </div>
-  <div class="svc-grid" id="svcGrid"></div>
-</div></section>
-
-<!-- CONDITIONS -->
-<section class="cond-bg"><div class="wrap center">
-  <span class="eyebrow">We're here for</span>
-  <h2 style="font-size:clamp(24px,3.4vw,34px);margin:8px 0 22px">Conditions we evaluate &amp; treat</h2>
-  <div class="cond" id="condList"></div>
-</div></section>
-
-<!-- RATES -->
-<section id="rates"><div class="wrap">
-  <div class="sec-h">
-    <span class="eyebrow">Simple, transparent pricing</span>
-    <h2>Rates</h2>
-    <p>No insurance? No problem. Self-pay rates based on California standards — and we accept many insurance plans too.</p>
-  </div>
-  <div class="rates-grid">
-    <table class="rates" id="ratesTable"><thead><tr><th>Service</th><th>Duration</th><th style="text-align:right">Fee</th></tr></thead><tbody></tbody></table>
-    <div class="pay-card">
-      <h3>Insurance &amp; payment</h3>
-      <p>We accept many insurance plans (see below). For self-pay, we accept:</p>
-      <div class="ways" id="payWays"><span>Zelle</span><span>PayPal</span></div>
-      <p style="margin-top:16px">We'll verify your specific coverage before your first visit — no charge to check.</p>
-      <a href="#insurance" class="btn light" style="border-color:rgba(255,255,255,.8)">See accepted insurance</a>
-    </div>
-  </div>
-</div></section>
-
-<!-- INSURANCE -->
-<section id="insurance" style="background:var(--sage-soft)"><div class="wrap center">
-  <div class="sec-h">
-    <span class="eyebrow">Coverage &amp; access</span>
-    <h2>Insurance accepted</h2>
-    <p>We work with a variety of insurance providers to support access across different plans. Tell us your plan when you book and we'll verify your benefits.</p>
-  </div>
-  <div class="ins-grid" id="insList"></div>
-  <p class="note" style="margin-top:18px">Plan participation can change — please confirm your specific coverage with us before your first visit.</p>
-</div></section>
-
-<!-- FAQ -->
-<section id="faq"><div class="wrap">
-  <div class="sec-h">
-    <span class="eyebrow">Good to know</span>
-    <h2>Frequently asked questions</h2>
-    <p>How telepsychiatry works and what sets this care apart.</p>
-  </div>
-  <div class="faq-wrap" id="faqWrap"></div>
-</div></section>
-
-<!-- BOOKING BAND -->
-<section class="book-band"><div class="wrap center">
-  <span class="eyebrow" style="color:var(--sage2)">Take the first step</span>
-  <h2 style="font-size:clamp(26px,3.6vw,38px);margin-top:8px">Your mental health matters.</h2>
-  <p>Book a confidential telehealth appointment with ZenZone Psychiatry. Evening and Saturday appointments are available throughout California. New patients welcome.</p>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-    <a href="#" class="btn gold" id="bandBook">Book on Zocdoc</a>
-    <a href="#" class="btn light" id="bandCall" style="border-color:rgba(255,255,255,.8)">Call (909) 288-4915</a>
-  </div>
-</div></section>
-
-<!-- CONTACT -->
-<section id="contact" style="background:var(--cream)"><div class="wrap">
-  <div class="sec-h">
-    <span class="eyebrow">Get in touch</span>
-    <h2>Contact ZenZone Psychiatry</h2>
-    <p>Questions about care, appointments or coverage? Send a message and we'll respond promptly.</p>
-  </div>
-  <div class="contact-grid">
-    <div class="contact-info">
-      <div class="item"><span class="ic">📞</span><div><b>Call us</b><span id="ciPhone">(909) 288-4915</span></div></div>
-      <div class="item"><span class="ic">✉️</span><div><b>Email</b><span id="ciEmail">info@zenzonepsychiatry.com</span></div></div>
-      <div class="item"><span class="ic">📍</span><div><b>Service area</b><span>Telehealth across California · Ontario, CA based</span></div></div>
-      <div class="item"><span class="ic">🗓️</span><div><b>Book online</b><span><a href="#" id="ciBook" style="color:var(--green);text-decoration:underline">Schedule on Zocdoc</a></span></div></div>
-    </div>
-    <form id="contactForm" onsubmit="return sendMsg(event)">
-      <div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
-      <div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@email.com"></div>
-      <div class="field"><label>Phone</label><input name="phone" placeholder="(000) 000-0000"></div>
-      <div class="field"><label>How can we help?</label><textarea name="message" rows="3" placeholder="A few words about what you're looking for"></textarea></div>
-      <button type="submit" class="btn green" style="width:100%;justify-content:center">Send message</button>
-      <p class="note" style="margin-top:8px;text-align:center">For emergencies, call 911 or 988. This form is not for urgent care.</p>
-    </form>
-  </div>
-</div></section>
-
-<!-- FOOTER -->
-<footer><div class="wrap">
-  <div class="fgrid">
+<section class="hero" id="top">
+  <div class="wrap">
     <div>
-      <img src="assets/main-logo.png" alt="ZenZone Psychiatry">
-      <p style="margin-top:14px;font-size:14px;color:#9db89a;max-width:30ch">Compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP.</p>
-      <div class="crisis"><b style="color:#fff">In a crisis?</b> If you're in danger or thinking of harming yourself, call or text <b>988</b> (Suicide &amp; Crisis Lifeline) or dial <b>911</b>. ZenZone Psychiatry is not an emergency service.</div>
+      <span class="eyebrow">ZenZone Psychiatry · Telehealth across California</span>
+      <h1>A calmer mind, <em>right when you need it</em>.</h1>
+      <p class="lead">Compassionate, precision‑driven telepsychiatry with May Akalemeaku, DNP, PMHNP — psychiatric evaluations, medication management and therapy for teens, adults and older adults, by secure video across California. Evening &amp; Saturday appointments.</p>
+      <div class="cta">
+        <button class="btn btn-olive" onclick="openBook()">Book a consultation</button>
+        <a class="btn btn-ghost j-phone-link" href="tel:+19092884915">📞 <span class="j-phone">(909) 288-4915</span></a>
+      </div>
+      <div class="trust">
+        <div><b>Telehealth</b><span>secure video visits</span></div>
+        <div><b>Teens &amp; up</b><span>adolescents · adults · older adults</span></div>
+        <div><b>Evening &amp; Sat</b><span>flexible appointments</span></div>
+        <div><b>Insurance</b><span>&amp; self‑pay welcome</span></div>
+      </div>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <div class="frame" id="heroReel"></div>
+      <figcaption class="cap"><b>A new season of care</b><span>Grounded, personal, and unhurried</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="ph"><img src="assets/img/about-clinician.jpg" alt="May Akalemeaku, DNP, PMHNP, in an unhurried consultation with a client" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">About ZenZone Psychiatry</span>
+      <h2>A calm place to heal — wherever you are.</h2>
+      <p>At ZenZone Psychiatry, we believe healing happens when skilled, compassionate care meets you exactly where — and when — you need it. We provide thorough psychiatric evaluations, thoughtful medication management, and supportive therapy by secure telehealth across California.</p>
+      <p>Every visit is unhurried and collaborative, built around your goals, your story and your pace — for adolescents, adults and older adults. Evening and Saturday appointments make care easy to fit into real life.</p>
+      <div class="mission">
+        <h4>Our mission</h4>
+        <p>To make mental health care safe, accessible, compassionate and personalized — so every person feels heard, respected and supported on the path to lasting well‑being.</p>
+      </div>
+      <div class="mission">
+        <h4>Our approach</h4>
+        <p>Clear diagnoses, evidence‑based treatment and genuine partnership — precision‑driven care that meets you where you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVIDER -->
+<section class="sec cream" id="provider">
+  <div class="wrap prov">
+    <div class="pv-photo" id="pvPhotoWrap">
+      <img id="pvPhoto" alt="" hidden>
+      <span class="pv-mono" id="pvMono">EO</span>
+      <div class="pv-badge"><b id="pvBadgeName">May Akalemeaku</b><span id="pvBadgeCred">DNP, PMHNP</span></div>
     </div>
     <div>
-      <h4>Explore</h4>
-      <a href="#about">About the provider</a><br>
-      <a href="#services">Our services</a><br>
-      <a href="#rates">Rates</a><br>
-      <a href="#insurance">Insurance accepted</a><br>
-      <a href="#faq">FAQs</a>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <a id="fPhone" href="tel:+19092884915">📞 (909) 288-4915</a><br>
-      <a id="fEmail" href="mailto:info@zenzonepsychiatry.com">✉ info@zenzonepsychiatry.com</a><br>
-      <a href="#" id="fBook">🗓️ Book on Zocdoc</a><br>
-      <span style="font-size:14px">Telehealth · California</span>
+      <span class="eyebrow">Meet your clinician</span>
+      <h2 id="pvName">May Akalemeaku, DNP, PMHNP</h2>
+      <div class="cred" id="pvCred">Psychiatric Mental Health Nurse Practitioner — Board Certified · Fort Bend, TX</div>
+      <p id="pvBio">May Akalemeaku is a doctorally prepared, board‑certified Psychiatric Mental Health Nurse Practitioner (DNP, PMHNP) serving clients across California by secure telehealth. Before nursing, she spent 24 years as a special education teacher — experience that shaped a patient, empathetic, whole‑person approach. She earned her BSN, an MSN specializing in Psychiatric Mental Health, and a Doctor of Nursing Practice (DNP) from Walden University. Her clinical experience spans inpatient behavioral and outpatient psychiatric care — supporting people with depression, anxiety, mood disorders, trauma and more, across the lifespan. Together, she builds a treatment plan aligned with your goals, your healing and lasting well‑being.</p>
+      <div class="pv-tags">
+        <span>Psychiatric Evaluations</span><span>Medication Management</span><span>Therapy &amp; Counseling</span><span>Adolescents · Adults · Older Adults</span><span>Secure Telehealth</span>
+      </div>
+      <button class="btn btn-olive" onclick="openBook()">Book with May →</button>
     </div>
   </div>
-  <div class="copyright">
-    <span>© <span id="yr"></span> ZenZone Psychiatry. All rights reserved.</span>
-    <span>Confidential &amp; HIPAA-conscious telepsychiatry.</span>
-  </div>
-</div></footer>
+</section>
 
-<div class="toast" id="toast"></div>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div class="k">What we stand for</div><h2>Our values</h2><p>Four commitments that shape every conversation at ZenZone.</p></div>
+    <div class="values">
+      <div class="value"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Integrity</b><span>We uphold honesty, accountability, ethical practice, and professional excellence.</span></div>
+      <div class="value"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke-linecap="round"/></svg></div><b>Individuality</b><span>We recognize that every person's story, experiences, and mental health needs are different.</span></div>
+      <div class="value"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z" stroke-linejoin="round"/></svg></div><b>Respect and Dignity</b><span>We create a judgment-free environment where every person feels valued and heard.</span></div>
+      <div class="value"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 15l5-5 4 4 7-7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h5v5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>Empowerment</b><span>We equip individuals with the support and tools to participate in their healing and build fulfilling lives.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec beige2" id="services">
+  <div class="wrap">
+    <div class="head"><div class="k">How we help</div><h2>Our services</h2><p>Comprehensive, evidence‑based care — delivered the way that fits your life.</p></div>
+    <div class="svcs">
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 3h6l1 4H8l1-4Z" stroke-linejoin="round"/><rect x="5" y="7" width="14" height="14" rx="2"/><path d="M12 11v6M9 14h6" stroke-linecap="round"/></svg></div><h3>Psychiatric Evaluations</h3><p>Thorough diagnostic assessments to understand what you're experiencing and build the right plan.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="8" width="13" height="8" rx="4"/><path d="M14 10l6-3M14 14l6 3" stroke-linecap="round"/></svg></div><h3>Medication Management</h3><p>Careful, ongoing prescribing and monitoring — adjusted collaboratively to how you feel.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 5h16v11H7l-3 3V5Z" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke-linecap="round"/></svg></div><h3>Therapy &amp; Counseling</h3><p>Supportive, goal‑focused talk therapy for individuals navigating life's challenges.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4" stroke-linecap="round"/></svg></div><h3>Secure Telehealth</h3><p>Private video visits from the comfort of home — wherever you are across the states we serve.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M14 20c0-2.2 1.5-3.6 3.5-3.6S21 17.8 21 20" stroke-linecap="round"/></svg></div><h3>Care for Every Stage</h3><p>Adolescents, adults and older adults — attentive, personalized care across the lifespan.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3a6 6 0 0 1 6 6c0 4-6 12-6 12S6 13 6 9a6 6 0 0 1 6-6Z" stroke-linejoin="round"/><circle cx="12" cy="9" r="2"/></svg></div><h3>Wellness &amp; Crisis Support</h3><p>Stress, burnout and life transitions — plus guidance to the right help in urgent moments.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream" id="conditions">
+  <div class="wrap">
+    <div class="head"><div class="k">Areas of focus</div><h2>What we treat</h2><p>If what you’re facing isn’t shown here, reach out — we’ll help you find the right support.</p></div>
+  </div>
+  <div class="reel r2"><div class="reel-track" id="condsTrack"></div></div>
+</section>
+
+<section class="sec navy" id="coverage">
+  <div class="wrap">
+    <div class="head"><div class="k">Where we care</div><h2>Telehealth, wherever you are</h2><p>Secure video visits reach you at home, anywhere in California — the same warm, unhurried care from wherever you feel most comfortable.</p></div>
+  </div>
+  <div class="reel r1"><div class="reel-track" id="statesTrack"></div></div>
+  <div class="wrap"><p class="reelnote">Licensing varies by state and expands over time — tell us where you’re located when you book and we’ll confirm availability. Imagery is representative.</p></div>
+</section>
+
+<!-- "Our song": hidden from the homepage scroll; reveals when the "Our Song" tab is tapped. Audio stays in DOM so touch-to-play + floating player work regardless. -->
+<section class="song" id="song">
+  <div class="wrap">
+    <div>
+      <div class="head" style="text-align:left;margin:0 0 6px;max-width:none"><div class="k">Our song</div></div>
+      <h2>“ZenZone”</h2>
+      <p class="intro">An anthem for the moment you decide to begin — and a reminder of all the ways we'll walk beside you. It starts playing as you arrive; tap below to replay it anytime.</p>
+      <div class="player">
+        <div class="pl-row">
+          <div class="disc"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+          <div><b>ZenZone — The Anthem</b><span>ZenZone Psychiatry · original song</span></div>
+        </div>
+        <audio id="songAudio" controls preload="auto" src=""></audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="insurance">
+  <div class="wrap">
+    <div class="head"><div class="k">Getting started</div><h2>Insurance &amp; payment</h2><p>We keep the first step simple — verify your benefits when you book.</p></div>
+    <div class="ins">
+      <div class="panel">
+        <h3>Insurance accepted</h3>
+        <p>We accept many major plans. Share your insurance when you book and we'll verify your benefits for you.</p>
+        <div class="chips"><span class="chip">Aetna</span><span class="chip">Cigna</span><span class="chip">UnitedHealthcare</span><span class="chip">Optum</span><span class="chip">Anthem Blue Cross</span><span class="chip">Medicare</span><span class="chip">Medi-Cal</span><span class="chip">Carelon</span><span class="chip">+ many more</span></div>
+      </div>
+      <div class="panel">
+        <h3>Self‑pay &amp; cards</h3>
+        <p>Prefer to pay directly? Clear, upfront pricing — pay securely by card, HSA or FSA.</p>
+        <div id="selfpayList"></div>
+        <div class="sp-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;flex:none"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke-linecap="round"/></svg>Self-pay by Zelle or PayPal · insurance also accepted · details shared when you book</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cream" id="contact">
+  <div class="wrap">
+    <div class="head"><div class="k">Reach out</div><h2>Let's find your moment</h2><p>Questions or ready to begin? We're here.</p></div>
+    <div class="cinfo">
+      <div class="ci-list">
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 5c0 9 6 15 15 15 1 0 1.8-.8 1.8-1.8v-2.5c0-.9-.7-1.6-1.6-1.7l-2.8-.3c-.6 0-1.1.3-1.4.8l-.8 1.3c-2.3-1.1-4.2-3-5.3-5.3l1.3-.8c.5-.3.8-.8.8-1.4l-.3-2.8C10.9 4.3 10.2 3.6 9.3 3.6H6.8C5.8 3.6 5 4.4 5 5.4Z" stroke-linejoin="round"/></svg></div><div><b>Call or text</b><a class="j-phone-link j-phone" href="tel:+19092884915">(909) 288-4915</a></div></div>
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6" stroke-linecap="round"/></svg></div><div><b>Email</b><a class="j-email-link j-email" href="mailto:info@zenzonepsychiatry.com">info@zenzonepsychiatry.com</a></div></div>
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Visits</b><span class="j-address">Secure telehealth by appointment · All of California</span></div></div>
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18" stroke-linecap="round"/></svg></div><div><b>Hours</b><span class="j-hours">Mon–Fri · 9:00 AM – 6:00 PM</span></div></div>
+      </div>
+      <div class="cta-band">
+        <h3>Your moment is now.</h3>
+        <p>Book a confidential consultation and take the first step toward feeling like yourself again.</p>
+        <button class="btn btn-outline" onclick="openBook()">Book a consultation →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="mark" id="footMark" style="width:178px;height:48px;background:#fff;border-radius:10px;padding:7px 12px"></span></div>
+        <p style="font-size:14px;max-width:34ch">Compassionate, precision‑driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP — a calm place to heal.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#about">About</a><a href="#provider" onclick="showClinician(event)">Your clinician</a><a href="#services">Services</a><a href="#coverage">Where we care</a><a href="#conditions">What we treat</a></div>
+      <div><h4>Get started</h4><a href="#insurance">Insurance &amp; payment</a><a href="#contact">Contact</a><a href="#" onclick="openBook();return false">Book a consultation</a></div>
+    </div>
+    <div class="crisis"><b>In crisis?</b> If you or someone you know is in immediate danger, call or text <b>988</b> (Suicide &amp; Crisis Lifeline) or dial 911. ZenZone is not an emergency service.</div>
+    <div class="foot-base"><span>© <span id="yr"></span> ZenZone Psychiatry · zenzonepsychiatry.com</span><span>Confidential &amp; HIPAA-conscious telepsychiatry · <a href="#" onclick="openAdmin();return false">Staff login</a></span></div>
+  </div>
+</footer>
+
+<div class="fplayer" id="fplayer" title="Play / pause our song" onclick="toggleSong()">
+  <span class="fbtn" id="fbtn"><svg id="ficon" viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></span>
+  <span class="ftx"><b>Our song: “ZenZone”</b><span id="fstate">Tap to play</span></span>
+  <span class="eq"><i></i><i></i><i></i></span>
+</div>
+
+<button class="chatfab" id="chatfab" onclick="toggleChat()" aria-label="Chat with us">
+  <svg viewBox="0 0 24 24"><path d="M5 4h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3.5V5a1 1 0 0 1 1-1Z"/></svg> Chat with us
+</button>
+<div class="chatwin" id="chatwin" aria-live="polite">
+  <div class="chathead"><span class="mk" id="chatMark"></span><div><b>ZenZone Assistant</b><small>Typically replies instantly</small></div><button class="cx" onclick="toggleChat()" aria-label="Close">✕</button></div>
+  <div class="chatbody" id="chatbody"></div>
+  <div class="cgate" id="chatGate">
+    <div class="field"><input id="c_name" placeholder="Your name *"></div>
+    <div class="row2"><div class="field"><input id="c_email" type="email" placeholder="Email *"></div><div class="field"><input id="c_phone" placeholder="Phone *" inputmode="tel"></div></div>
+    <button class="btn btn-olive" style="width:100%" onclick="startChat()">Start chat</button>
+    <div class="msg" id="cgateMsg" style="text-align:center"></div>
+    <div class="cnote">We ask for your details so our care team can follow up. By starting, you agree to be contacted.</div>
+  </div>
+  <div class="cinput" id="chatInputRow" hidden>
+    <input id="c_text" placeholder="Type a message…" onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()">Send</button>
+  </div>
+</div>
+
+<!-- BOOK MODAL -->
+<div class="ov-bg" id="bookModal">
+  <div class="card-modal">
+    <button class="x" onclick="closeBook()">✕</button>
+    <h3>Book a consultation</h3>
+    <p class="sub">Tell us a little about you and we'll reach out to confirm your time.</p>
+    <div class="field"><label>Full name</label><input id="b_name" placeholder="Your name"></div>
+    <div class="row2"><div class="field"><label>Email</label><input id="b_email" type="email" placeholder="you@email.com"></div><div class="field"><label>Phone</label><input id="b_phone" placeholder="(555) 000‑0000"></div></div>
+    <div class="row2"><div class="field"><label>This visit is for</label><select id="b_for"><option>Myself</option><option>My child</option><option>A family member</option></select></div><div class="field"><label>Preferred date</label><input id="b_date" type="date"></div></div>
+    <div class="field"><label>State you’re located in</label><input id="b_state" placeholder="e.g. Los Angeles, San Diego"></div>
+    <div class="field"><label>Visit type</label><select id="b_visit"><option>Telehealth (secure video)</option></select></div>
+    <div class="field"><label>What brings you in? <span style="font-weight:400;color:var(--mute)">(optional)</span></label><textarea id="b_concern" rows="2" placeholder="A few words about what you're looking for"></textarea></div>
+    <button class="btn btn-olive" style="width:100%" onclick="submitBook()">Request appointment</button>
+    <div class="msg" id="bookMsg"></div>
+    <div class="paybox">
+      <div class="pb-h">Self-pay rates (insurance also accepted)</div>
+      <div id="bookPay"></div>
+      <div class="sp-note">Self-pay by Zelle or PayPal — we’ll share details when we confirm your appointment.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div class="ov-bg" id="adminBg">
+  <div class="card-modal wide">
+    <button class="x" onclick="closeAdmin()">✕</button>
+
+    <div id="adLogin">
+      <h3>Staff login</h3>
+      <p class="sub">Manage your ZenZone site — contact details, your photo, reel images and password — from any device.</p>
+      <div class="field"><label>Password</label><input id="adPass" type="password" placeholder="Enter password" onkeydown="if(event.key==='Enter')adminLogin()"></div>
+      <button class="btn btn-navy" style="width:100%" onclick="adminLogin()">Sign in</button>
+      <div class="msg" id="adLoginMsg"></div>
+      <span class="link" onclick="showForgot()">Forgot password?</span>
+    </div>
+
+    <div id="adForgot" hidden>
+      <h3>Reset your password</h3>
+      <p class="sub">We'll email a 6‑digit reset code to your recovery email.</p>
+      <div id="forgotStep1">
+        <div class="field"><label>Recovery email</label><input id="fgEmail" type="email" placeholder="you@email.com"></div>
+        <button class="btn btn-navy" style="width:100%" onclick="sendReset()">Email me a reset code</button>
+      </div>
+      <div id="forgotStep2" hidden>
+        <div class="field"><label>Reset code (from your email)</label><input id="fgCode" placeholder="6‑digit code" inputmode="numeric"></div>
+        <div class="field"><label>New password</label><input id="fgNew" type="password" placeholder="New password"></div>
+        <button class="btn btn-olive" style="width:100%" onclick="confirmReset()">Set new password</button>
+      </div>
+      <div class="msg" id="fgMsg"></div>
+      <span class="link" onclick="backToLogin()">← Back to sign in</span>
+    </div>
+
+    <div id="adPanel" hidden>
+      <h3 style="margin-bottom:2px">ZenZone admin</h3>
+      <p class="sub">Changes save instantly on this device. <span id="syncNote"></span></p>
+      <div class="tabs">
+        <button class="active" data-tab="contact" onclick="adTab('contact')">Contact</button>
+        <button data-tab="provider" onclick="adTab('provider')">Clinician</button>
+        <button data-tab="photos" onclick="adTab('photos')">Reel photos</button>
+        <button data-tab="bookings" onclick="adTab('bookings')">Bookings</button>
+        <button data-tab="messages" onclick="adTab('messages')">Messages</button>
+        <button data-tab="reports" onclick="adTab('reports')">Reports</button>
+        <button data-tab="security" onclick="adTab('security')">Security</button>
+      </div>
+
+      <div class="tabpane active" id="tab-contact">
+        <div class="row2"><div class="field"><label>Phone</label><input id="s_phone"></div><div class="field"><label>Email</label><input id="s_email" type="email"></div></div>
+        <div class="field"><label>Visits / location line</label><input id="s_address"></div>
+        <div class="field"><label>Hours</label><input id="s_hours"></div>
+        <div class="field"><label>Alert email(s) <span style="font-weight:400;color:var(--mute)">(new booking &amp; chat‑lead alerts; separate multiple with commas)</span></label><input id="s_notify" type="text"></div>
+        <button class="btn btn-olive" onclick="saveContact()">Save contact</button>
+        <div class="msg" id="contactMsg"></div>
+      </div>
+
+      <div class="tabpane" id="tab-provider">
+        <div class="photorow">
+          <img id="pvThumb" alt="" src="">
+          <div class="pr-main"><b>Clinician headshot</b><span>Upload from your phone or computer (JPG/PNG).</span></div>
+          <label class="up">Upload<input type="file" accept="image/*" onchange="uploadHeadshot(this)"></label>
+        </div>
+        <div class="row2"><div class="field"><label>Name</label><input id="s_pvName"></div><div class="field"><label>Credential line</label><input id="s_pvCred"></div></div>
+        <div class="field"><label>Bio</label><textarea id="s_pvBio" rows="5"></textarea></div>
+        <button class="btn btn-olive" onclick="saveProvider()">Save clinician</button>
+        <span class="link" onclick="removeHeadshot()">Remove headshot (use monogram)</span>
+        <div class="msg" id="provMsg"></div>
+      </div>
+
+      <div class="tabpane" id="tab-photos">
+        <div class="admNote">Tap <b>Replace</b> on any card to upload a new photo from your phone gallery or camera. Updates appear immediately.</div>
+        <div class="admSub">Hero reel (top of page)</div>
+        <div id="heroAdmin"></div>
+        <label class="up" style="display:inline-flex;margin:2px 0 12px">+ Add hero photo<input type="file" accept="image/*" onchange="addHero(this)"></label>
+        <div class="admSub">“Where we care” reel (states)</div>
+        <div id="statesAdmin"></div>
+        <div class="admSub">“What we treat” reel (conditions)</div>
+        <div id="condsAdmin"></div>
+        <span class="link" onclick="resetPhotos()">Reset all reel photos to originals</span>
+        <div class="msg" id="photoMsg"></div>
+      </div>
+
+      <div class="tabpane" id="tab-bookings">
+        <div class="admNote">Every booking request from the site appears here, and an alert email is sent to your booking address.</div>
+        <div id="bookingsAdmin"><p style="color:var(--mute);font-size:13px">Loading…</p></div>
+        <span class="link" onclick="loadBookings()">↻ Refresh</span>
+      </div>
+
+      <div class="tabpane" id="tab-messages">
+        <div class="admNote">Visitors who start a chat leave their name, email &amp; phone here, with the conversation.</div>
+        <div id="chatsAdmin"><p style="color:var(--mute);font-size:13px">Loading…</p></div>
+        <span class="link" onclick="loadChats()">↻ Refresh</span>
+      </div>
+
+      <div class="tabpane" id="tab-reports">
+        <div class="admNote">Live website analytics and lead‑capture report (chat + bookings), updated as people visit.</div>
+        <div class="admSub">Website analytics</div>
+        <div id="anaStats" class="rstats"></div>
+        <div id="anaChart"></div>
+        <div class="admSub" style="margin-top:16px">Lead capture</div>
+        <div id="leadStats" class="rstats"></div>
+        <div id="leadList"></div>
+        <span class="link" onclick="loadReports()">↻ Refresh</span>
+        <div class="msg" id="repMsg"></div>
+      </div>
+
+      <div class="tabpane" id="tab-security">
+        <div class="field"><label>Current password</label><input id="s_cur" type="password"></div>
+        <div class="row2"><div class="field"><label>New password</label><input id="s_new" type="password"></div><div class="field"><label>Confirm new password</label><input id="s_new2" type="password"></div></div>
+        <button class="btn btn-navy" onclick="changePw()">Update password</button>
+        <div class="msg" id="pwMsg"></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+        <div class="field"><label>Recovery email (where reset codes are sent)</label><input id="s_recovery" type="email"></div>
+        <button class="btn btn-outline" onclick="saveRecovery()">Save recovery email</button>
+        <div class="msg" id="recMsg"></div>
+      </div>
+
+      <div style="margin-top:16px;text-align:right"><span class="link" onclick="adminLogout()">Sign out</span></div>
+    </div>
+  </div>
+</div>
 
 <script>
-  /* ---------- Config (editable in admin → localStorage) ---------- */
-  var DEFAULTS = {
-    providerName:'Meet May Akalemeaku, DNP, PMHNP, MSN',
-    phone:'(909) 288-4915',
-    email:'info@zenzonepsychiatry.com',
-    zocdoc:'https://www.zocdoc.com/practice/zenzone-psychiatry-153065?lock=true&isNewPatient=false&referrerType=widget',
-    bookingKey:'',   /* Web3Forms access key for the contact form (optional) */
-    bio:'',          /* optional: override provider bio (HTML). Blank = default. */
-    photo:'',        /* optional: provider headshot (data URL). Blank = logo placeholder. */
-    heroPhoto:'',    /* optional: hero background image (data URL). Blank = default. */
-    rates:[
-      ['Psychiatric Initial Evaluation','45–60 min','$350'],
-      ['Psychiatric Follow-up','20–30 min','$200'],
-      ['Psychotherapy Initial Evaluation','45 min','$250'],
-      ['Psychotherapy Follow-up','20–30 min','$150']
-    ],
-    payments:['Zelle','PayPal']
-  };
-  var CFG = Object.assign({}, DEFAULTS);
-  try{ CFG = Object.assign(CFG, JSON.parse(localStorage.getItem('zz_cfg')||'{}')); }catch(e){}
+  document.getElementById('yr').textContent=new Date().getFullYear();
 
-  var SERVICES = [
-    ['🧭','Psychiatric Evaluations','Comprehensive evaluations that clarify symptoms and guide a clear plan of care.'],
-    ['💊','Medication Management','Thoughtful medication review and adjustment aligned with your needs and response.'],
-    ['⚡','ADHD Assessment & Care','Careful assessment of attention patterns to guide structured, effective ADHD plans.'],
-    ['🌧️','Depression','Evaluation of depressive patterns to support consistent, effective treatment.'],
-    ['🌊','Anxiety','Monitoring anxiety patterns to support calmer days and emotional management.'],
-    ['🔄','Bipolar & Mood','Tracking the patterns that influence mood for organized monitoring and care.'],
-    ['🔁','OCD','Understanding compulsive cycles to support healthier, steadier responses.'],
-    ['🧩','Autism Spectrum','Assessment of behavioral traits to guide supportive, individualized interventions.'],
-    ['🍃','Eating Disorders','Examining eating patterns to guide structured, compassionate treatment direction.'],
-    ['🕊️','Trauma-Informed Support','Care that recognizes trauma cues and keeps every session safe and supportive.'],
-    ['👪','Psychoeducation','Clear explanations of diagnoses so patients and families can coordinate care.'],
-    ['💻','Telehealth (CA)','Secure virtual sessions that keep your care consistent, wherever you are.']
-  ];
-  var CONDITIONS = ['Anxiety','Depression','ADHD','Bipolar & Mood','Trauma & PTSD','OCD','Autism Spectrum','Eating Disorders','Psychosis','Mood Disorders','Stress & Burnout','Medication Management'];
-  var INSURERS = ['Aetna','Aetna Student Health','Anthem Blue Cross','Cigna','United Healthcare','Optum / UHC','Medicare','Medi-Cal','Multiplan','Meritain Health','Curative','Carelon Behavioral Health','HMC','AmeriHealth Administrators','AmeriHealth Administrators — Medicare','L.A. Care Health Plan','L.A. Care Medicare Plus (HMO D-SNP)','SFHP Care Plus (HMO D-SNP)','Santa Clara Family Health Plan','San Francisco Health Plan','Health Plan of San Joaquin','Gold Coast Health Plan'];
-  var FAQS = [
-    ['How does ZenZone Psychiatry maintain clinical accuracy through virtual care?','Care is guided by detailed clinical review, with the provider closely observing symptom patterns and medication responses during each session. This allows diagnostic direction and treatment adjustments to reflect your real presentation rather than assumptions.'],
-    ['What makes this different from a traditional in-person practice?','Services are delivered through structured telepsychiatry that preserves evaluation accuracy, follow-up consistency and medication oversight — without requiring travel, so your care continues even during scheduling or mobility limitations.'],
-    ['How is long-term progress monitored over time?','Through ongoing symptom tracking, medication reviews and outcome evaluation during regular virtual sessions, so treatment stays aligned with how you’re actually responding rather than an earlier snapshot.'],
-    ['What role does psychoeducation play for patients and families?','Psychoeducation helps you and your family understand diagnoses, treatment direction and how symptoms develop — supporting coordinated, informed involvement throughout your care.'],
-    ['Do you provide telepsychiatry for older adults?','Yes. Care is structured to address mood, cognitive changes, medication tolerance and functional shifts, so older adults can stay engaged in treatment without relying on transportation or in-person visits.']
-  ];
+  /* ---------- logo mark (inline SVG) ---------- */
+  /* ZenZone emblem — the real logo artwork (transparent PNG) */
+  function markSVG(key){return '<img src="assets/main-logo.png" alt="ZenZone Psychiatry" style="width:100%;height:100%;object-fit:contain;display:block">';}
+  document.getElementById('brandMark').innerHTML=markSVG('h');
+  document.getElementById('footMark').innerHTML=markSVG('f');
+  (function(){var l=document.createElement('link');l.rel='icon';l.type='image/png';l.href='assets/main-logo.png';document.head.appendChild(l);})();
+
+  /* hero photo reel — admin-managed, flowing happy photos */
+  var heroTimer=null;
+  function renderHero(s){
+    var f=document.getElementById('heroReel'); if(!f)return;
+    var H=(s&&s.hero&&s.hero.length)?s.hero:['assets/img/hero1.jpg','assets/img/hero2.jpg','assets/img/hero3.jpg','assets/img/hero4.jpg','assets/img/hero5.jpg'];
+    f.innerHTML=H.map(function(src,i){return '<img src="'+String(src).replace(/"/g,'&quot;')+'" alt="A warm moment of care at ZenZone" class="'+(i===0?'on':'')+'">';}).join('');
+    var imgs=f.querySelectorAll('img'), idx=0;
+    if(heroTimer){clearInterval(heroTimer);heroTimer=null;}
+    if(imgs.length>1) heroTimer=setInterval(function(){ imgs[idx].classList.remove('on'); idx=(idx+1)%imgs.length; imgs[idx].classList.add('on'); }, 3600);
+  }
+
+  /* ---------- settings / storage (server-backed via Cloudflare Worker) ---------- */
+  var API='https://zenzone-api.fern-swift.workers.dev';
+  var LS='kairos_settings_v2';
+  function clone(o){return JSON.parse(JSON.stringify(o));}
+  var STATE=null, AUTH_PW='', adminOpen=false;
+  var DEF={
+    phone:'(909) 288-4915', email:'info@zenzonepsychiatry.com', notify:'info@zenzonepsychiatry.com',
+    address:'Secure telehealth by appointment · All of California', hours:'Mon–Sat · Evening & Saturday appointments',
+    pvName:'May Akalemeaku, DNP, PMHNP', pvCred:'Psychiatric Mental Health Nurse Practitioner — Board Certified · California',
+    pvBio:document.getElementById('pvBio').textContent, headshot:'assets/provider-banner.jpg',
+    hero:['assets/img/hero1.jpg','assets/img/hero2.jpg','assets/img/hero3.jpg','assets/img/hero4.jpg','assets/img/hero5.jpg'],
+    states:[['Los Angeles','assets/img/land3.jpg','live'],['San Diego','assets/img/land2.jpg','live'],['San Francisco Bay','assets/img/land1.jpg','live'],['Sacramento','assets/img/land4.jpg','live'],['Inland Empire · Ontario','assets/img/land1.jpg','live']],
+    conds:[['Anxiety','Worry, panic & unease','assets/img/cnd1.jpg'],['Depression','Low mood & loss of joy','assets/img/cnd2.jpg'],['ADHD','Focus & attention','assets/img/cnd3.jpg'],['Bipolar Disorder','Mood highs & lows','assets/img/cnd4.jpg'],['PTSD & Trauma','Healing from the past','assets/img/cnd5.jpg'],['OCD','Intrusive thoughts','assets/img/cnd6.jpg'],['Insomnia','Rest & sleep','assets/img/cnd7.jpg'],['Stress & Burnout','Overwhelm & fatigue','assets/img/cnd8.jpg'],['Grief & Loss','Moving through sorrow','assets/img/cnd9.jpg'],['Mood Disorders','Steadier days','assets/img/cnd10.jpg']],
+    selfpay:[{id:'eval',label:'Psychiatric Initial Evaluation',desc:'45–60 min · new patients',amount:35000},{id:'followup',label:'Psychiatric Follow‑Up',desc:'20–30 min · medication management',amount:20000},{id:'thereval',label:'Psychotherapy Initial Evaluation',desc:'45 min',amount:25000},{id:'therapy',label:'Psychotherapy Follow‑Up',desc:'20–30 min',amount:15000}]
+  };
+  function loadLocal(){ try{var s=JSON.parse(localStorage.getItem(LS)); if(s) return Object.assign(clone(DEF),s);}catch(e){} return clone(DEF); }
+  function cacheLocal(){ try{localStorage.setItem(LS,JSON.stringify(STATE));}catch(e){} }
+  STATE=loadLocal();
+  function SET(){ return STATE; }
+  function api(path,body){ return fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){return r.json().then(function(j){j._s=r.status;return j;});}); }
+  function SAVE(s,msgId){
+    STATE=s; cacheLocal(); applySettings();
+    if(AUTH_PW){
+      api('/api/settings',{password:AUTH_PW,settings:STATE}).then(function(j){
+        if(msgId)flash(msgId,!!j.ok,j.ok?'Saved & published live to all visitors.':'Saved on this device only (server: '+(j.error||'error')+').');
+      }).catch(function(){ if(msgId)flash(msgId,false,'Saved on this device only (offline — not yet published).'); });
+    } else if(msgId){ flash(msgId,true,'Saved on this device.'); }
+  }
 
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-  function tel(p){return 'tel:+1'+String(p).replace(/[^0-9]/g,'');}
+  var pinTele='<span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8" stroke-linecap="round"/></svg>Telehealth</span>';
+  function stateCard(s){var soon=(s[2]==='soon');
+    var pin=soon?'<span class="pin" style="background:rgba(194,161,90,.96);color:#1b2440">Coming soon</span>':pinTele;
+    return '<div class="rcard'+(soon?' soon':'')+'"><img src="'+esc(s[1])+'" alt="" loading="lazy"><div class="ov"></div>'+pin+'<div class="lab"><b>'+esc(s[0])+'</b><span>'+(soon?'Coming soon':'Telehealth available')+'</span></div></div>';}
+  function condCard(c){return '<div class="rcard olive"><img src="'+esc(c[2])+'" alt="" loading="lazy"><div class="ov"></div><span class="pin">We treat</span><div class="lab"><b>'+esc(c[0])+'</b><span>'+esc(c[1])+'</span></div></div>';}
 
-  /* render */
-  document.getElementById('svcGrid').innerHTML = SERVICES.map(function(s){return '<div class="svc"><div class="ic">'+s[0]+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p></div>';}).join('');
-  document.getElementById('condList').innerHTML = CONDITIONS.map(function(c){return '<span>'+esc(c)+'</span>';}).join('');
-  document.getElementById('insList').innerHTML = INSURERS.map(function(i){return '<span>'+esc(i)+'</span>';}).join('');
-  document.getElementById('faqWrap').innerHTML = FAQS.map(function(f){return '<details class="faq"><summary><span>'+esc(f[0])+'</span><span class="pm">+</span></summary><div class="ans">'+esc(f[1])+'</div></details>';}).join('');
-
-  function applyCfg(){
-    document.getElementById('provName').textContent = CFG.providerName;
-    ['tbPhone','hcPhone','fPhone'].forEach(function(id){var e=document.getElementById(id);if(e){e.href=tel(CFG.phone);}});
-    document.getElementById('tbPhone').textContent='📞 '+CFG.phone;
-    document.getElementById('hcPhone').innerHTML='<span class="ic">📞</span> '+CFG.phone;
-    document.getElementById('fPhone').textContent='📞 '+CFG.phone;
-    document.getElementById('ciPhone').textContent=CFG.phone;
-    document.getElementById('heroCall').textContent='Call '+CFG.phone;
-    document.getElementById('bandCall').textContent='Call '+CFG.phone;
-    ['tbEmail','hcEmail','fEmail'].forEach(function(id){var e=document.getElementById(id);if(e){e.href='mailto:'+CFG.email;}});
-    document.getElementById('tbEmail').textContent='✉ '+CFG.email;
-    document.getElementById('hcEmail').innerHTML='<span class="ic">✉️</span> '+CFG.email;
-    document.getElementById('fEmail').textContent='✉ '+CFG.email;
-    document.getElementById('ciEmail').textContent=CFG.email;
-    ['navBook','heroBook','hcBook','aboutBook','bandBook','ciBook','fBook'].forEach(function(id){var e=document.getElementById(id);if(e){e.href=CFG.zocdoc;e.target='_blank';e.rel='noopener';}});
-    // rates
-    document.querySelector('#ratesTable tbody').innerHTML = (CFG.rates||[]).map(function(r){return '<tr><td class="svc-n">'+esc(r[0])+'</td><td>'+esc(r[1])+'</td><td style="text-align:right"><span class="fee">'+esc(r[2])+'</span></td></tr>';}).join('');
-    document.getElementById('payWays').innerHTML = (CFG.payments||[]).map(function(p){return '<span>'+esc(p)+'</span>';}).join('');
-    if((CFG.bio||'').trim()){ document.getElementById('provBio').innerHTML = CFG.bio; }
-    if((CFG.photo||'').trim()){ document.getElementById('aboutPhoto').outerHTML = '<img id="aboutPhoto" src="'+CFG.photo+'" alt="'+esc(CFG.providerName)+'">'; }
-    if((CFG.heroPhoto||'').trim()){ var hb=document.getElementById('heroBg'); if(hb){ hb.style.backgroundImage='url('+CFG.heroPhoto+')'; hb.style.opacity='.3'; } }
+  function applySettings(){
+    var s=SET();
+    document.querySelectorAll('.j-phone').forEach(function(e){e.textContent=s.phone;});
+    document.querySelectorAll('.j-phone-link').forEach(function(e){e.setAttribute('href','tel:'+s.phone.replace(/[^0-9+]/g,''));});
+    document.querySelectorAll('.j-email').forEach(function(e){e.textContent=s.email;});
+    document.querySelectorAll('.j-email-link').forEach(function(e){e.setAttribute('href','mailto:'+s.email);});
+    document.querySelectorAll('.j-address').forEach(function(e){e.textContent=s.address;});
+    document.querySelectorAll('.j-hours').forEach(function(e){e.textContent=s.hours;});
+    document.getElementById('pvName').textContent=s.pvName;
+    document.getElementById('pvCred').textContent=s.pvCred;
+    document.getElementById('pvBio').textContent=s.pvBio;
+    var parts=s.pvName.split(',');
+    var words=parts[0].trim().split(/\s+/);
+    var shortNm=words.length>1?(words[0]+' '+words[words.length-1]):words[0];
+    document.getElementById('pvBadgeName').textContent=shortNm;
+    document.getElementById('pvBadgeCred').textContent=(parts[1]||'DNP, PMHNP').trim();
+    var mono=((words[0]?words[0][0]:'E')+(words.length>1?words[words.length-1][0]:'O')).toUpperCase();
+    document.getElementById('pvMono').textContent=mono;
+    var img=document.getElementById('pvPhoto');
+    if(s.headshot){img.src=s.headshot;img.hidden=false;document.getElementById('pvMono').hidden=true;}
+    else{img.hidden=true;document.getElementById('pvMono').hidden=false;}
+    // reels
+    var st=document.getElementById('statesTrack'); var sc=s.states.map(stateCard).join(''); st.innerHTML=sc+sc;
+    var ct=document.getElementById('condsTrack'); var cc=s.conds.map(condCard).join(''); ct.innerHTML=cc+cc;
+    renderHero(s);
+    renderSelfpay(s);
   }
-  applyCfg();
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  document.getElementById('heroCall').addEventListener('click',function(e){e.preventDefault();location.href=tel(CFG.phone);});
-  document.getElementById('bandCall').addEventListener('click',function(e){e.preventDefault();location.href=tel(CFG.phone);});
-
-  function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2800);}
-
-  function sendMsg(e){
-    e.preventDefault();
-    var f=e.target,data={};new FormData(f).forEach(function(v,k){data[k]=v;});
-    var done=function(){ f.reset(); toast('Thank you — your message was sent. We’ll be in touch soon.'); };
-    var key=(CFG.bookingKey||'').trim();
-    if(key){
-      fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-        body:JSON.stringify(Object.assign({access_key:key,subject:'New ZenZone Psychiatry message',from_name:'ZenZone Website'},data))})
-        .then(done).catch(function(){ fallbackMail(data); });
-    } else { fallbackMail(data); }
-    return false;
-    function fallbackMail(d){
-      var body='Name: '+(d.name||'')+'%0D%0AEmail: '+(d.email||'')+'%0D%0APhone: '+(d.phone||'')+'%0D%0A%0D%0A'+(d.message||'');
-      window.location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent('Website message from '+(d.name||''))+'&body='+body;
-      done();
-    }
+  /* ---------- self-pay Stripe checkout ---------- */
+  function money(cents){ var n=(Number(cents)||0)/100; return '$'+(n%1===0? n.toFixed(0) : n.toFixed(2)); }
+  function selfpayHTML(list){ return (list||[]).map(function(it){
+      return '<div class="sp-item"><div class="sp-main"><b>'+esc(it.label)+'</b>'+(it.desc?'<span>'+esc(it.desc)+'</span>':'')+'</div>'+
+        '<div class="sp-right"><div class="sp-price">'+money(it.amount)+'</div>'+
+        '</div></div>';
+    }).join(''); }
+  function renderSelfpay(s){ var list=(s&&s.selfpay&&s.selfpay.length)?s.selfpay:(DEF.selfpay||[]);
+    var a=document.getElementById('selfpayList'); if(a)a.innerHTML=selfpayHTML(list);
+    var b=document.getElementById('bookPay'); if(b)b.innerHTML=selfpayHTML(list); }
+  function payFor(service, btn){
+    var name=val('b_name')||'', email=val('b_email')||'', label='';
+    if(btn){ label=btn.textContent; btn.disabled=true; btn.textContent='Starting…'; }
+    fetch(API+'/api/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service:service,name:name,email:email})})
+      .then(function(r){return r.json();}).then(function(j){
+        if(j&&j.url){ window.location.href=j.url; return; }
+        if(btn){ btn.disabled=false; btn.textContent=label; }
+        payBanner(j&&j.error==='not-configured' ? 'Online card payment isn’t switched on yet — please call us to pay.' : 'Sorry, we couldn’t start secure checkout. Please try again or call us.', true);
+      }).catch(function(){ if(btn){ btn.disabled=false; btn.textContent=label; } payBanner('Network error — please try again or call us.', true); });
   }
-  // close mobile nav on link tap
-  document.querySelectorAll('#navLinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open');});});
+  function payBanner(text, isErr){ var d=document.createElement('div'); d.className='paybanner'+(isErr?' err':''); d.textContent=text; document.body.appendChild(d);
+    setTimeout(function(){ d.style.transition='opacity .5s'; d.style.opacity='0'; setTimeout(function(){ if(d.parentNode)d.remove(); },550); }, isErr?6500:8000); }
+  (function(){ try{ var q=new URLSearchParams(location.search);
+    if(q.get('paid')==='1'){ payBanner('✓ Payment received — thank you! Our care team will confirm your appointment shortly.'); history.replaceState({},'',location.pathname); }
+    else if(q.get('canceled')==='1'){ payBanner('Payment canceled — no charge was made. You can try again anytime.', true); history.replaceState({},'',location.pathname); }
+  }catch(e){} })();
+  applySettings();
+  /* pull live, shared content for every visitor */
+  fetch(API+'/api/settings').then(function(r){return r.json();}).then(function(remote){
+    if(remote&&typeof remote==='object'&&Object.keys(remote).length){ STATE=Object.assign(clone(DEF),remote); cacheLocal(); applySettings(); if(adminOpen&&AUTH_PW)fillPanel(); }
+  }).catch(function(){});
+
+  /* lightweight visit tracking (for admin analytics) */
+  (function(){
+    var vid, first=false;
+    try{ vid=localStorage.getItem('kairos_vid'); if(!vid){ vid=Date.now().toString(36)+Math.random().toString(36).slice(2,8); localStorage.setItem('kairos_vid',vid); first=true; } }catch(e){ vid='anon'; }
+    try{ fetch(API+'/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({vid:vid,first:first})}); }catch(e){}
+  })();
+
+  /* ---------- song ---------- */
+  var song=document.getElementById('songAudio');
+  var fplayer=document.getElementById('fplayer'), fstate=document.getElementById('fstate');
+  var ficon=document.getElementById('ficon'), hint=document.getElementById('songhint');
+  var PLAY='<path d="M8 5v14l11-7L8 5Z"/>', PAUSE='<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
+  function audible(){ return song && !song.paused && !song.muted && !song.ended; }
+  function paintUI(){
+    var on=audible(), going=song&&!song.paused&&!song.ended;
+    fplayer.classList.toggle('on',on);
+    ficon.innerHTML=going?PAUSE:PLAY;
+    fstate.textContent=on?'Now playing':(going?'Tap for sound':'Tap to play');
+    if(on&&hint)hint.style.display='none';
+  }
+  if(song){ ['play','pause','ended','volumechange'].forEach(function(e){song.addEventListener(e,paintUI);}); song.volume=0.85; song.loop=true; }
+  /* ANY touch / tap / click / key / scroll anywhere on the site starts the song */
+  var GEST=['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','click','keydown','scroll','wheel'];
+  function cleanupGesture(){ GEST.forEach(function(ev){ document.removeEventListener(ev,firstGesture,true); window.removeEventListener(ev,firstGesture,true); }); }
+  function unmutePlay(){ if(!song)return; song.muted=false; song.volume=0.85; try{ var p=song.play(); if(p&&p.then)p.then(function(){ if(audible())cleanupGesture(); }).catch(function(){}); }catch(e){} paintUI(); }
+  function startSong(){ unmutePlay(); }
+  function toggleSong(){ if(!song)return; if(song.paused||song.muted){ unmutePlay(); } else { song.pause(); } }
+  function firstGesture(){ unmutePlay(); }   /* fires in capture phase, before any button handler */
+  function bindGestures(){ GEST.forEach(function(ev){ var o={capture:true,passive:true}; document.addEventListener(ev,firstGesture,o); window.addEventListener(ev,firstGesture,o); }); }
+  bindGestures();
+  /* start the song the moment they arrive — muted autoplay is allowed on all devices; it unmutes on first touch */
+  window.addEventListener('load',function(){ if(!song)return; song.muted=true; var p=song.play(); if(p&&p.catch)p.catch(function(){}); setTimeout(function(){ if(song.paused){ try{ song.play(); }catch(e){} } },400); });
+
+  /* ---------- booking ---------- */
+  function showClinician(e){if(e&&e.preventDefault)e.preventDefault();var p=document.getElementById('provider');if(p){p.classList.add('show');setTimeout(function(){p.scrollIntoView({behavior:'smooth',block:'start'});},20);}}
+  if(location.hash==='#provider'){document.addEventListener('DOMContentLoaded',function(){var p=document.getElementById('provider');if(p){p.classList.add('show');setTimeout(function(){p.scrollIntoView({block:'start'});},40);}});}
+  function showSong(e){if(e&&e.preventDefault)e.preventDefault();var s=document.getElementById('song');if(s){s.classList.add('show');setTimeout(function(){s.scrollIntoView({behavior:'smooth',block:'start'});},20);}}
+  if(location.hash==='#song'){document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('song');if(s){s.classList.add('show');setTimeout(function(){s.scrollIntoView({block:'start'});},40);}});}
+  function openBook(){var m=document.getElementById('bookModal');m.classList.add('open');document.body.style.overflow='hidden';var d=document.getElementById('b_date');if(d&&!d.value)d.value=new Date(Date.now()+864e5).toISOString().slice(0,10);}
+  function closeBook(){document.getElementById('bookModal').classList.remove('open');document.body.style.overflow='';}
+  document.getElementById('bookModal').addEventListener('click',function(e){if(e.target===this)closeBook();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeBook();closeAdmin();}});
+  function closeMob(){document.getElementById('mob').classList.remove('open');}
+  function val(id){var el=document.getElementById(id);return el?el.value.trim():'';}
+  function submitBook(){
+    var m=document.getElementById('bookMsg');
+    if(!val('b_name')||!val('b_email')||!val('b_phone')){m.textContent='Please add your name, email and phone.';m.style.color='#c0392b';return;}
+    var bk={name:val('b_name'),email:val('b_email'),phone:val('b_phone'),for:val('b_for'),date:val('b_date'),state:val('b_state'),visit:val('b_visit'),concern:val('b_concern')};
+    try{var a=JSON.parse(localStorage.getItem('kairos_bookings')||'[]');a.unshift(Object.assign({at:new Date().toISOString()},bk));localStorage.setItem('kairos_bookings',JSON.stringify(a));}catch(e){}
+    m.style.color='#5E6B3F';m.textContent='Thank you, '+val('b_name').split(' ')[0]+'! Your request is in — our care team will reach out shortly.';
+    api('/api/book',bk).catch(function(){});
+    setTimeout(closeBook,2600);
+  }
+
+  /* ---------- admin (server-backed) ---------- */
+  function openAdmin(){document.getElementById('adminBg').classList.add('open');document.body.style.overflow='hidden';adminOpen=true;showLogin();}
+  function closeAdmin(){document.getElementById('adminBg').classList.remove('open');document.body.style.overflow='';adminOpen=false;}
+  document.getElementById('adminBg').addEventListener('click',function(e){if(e.target===this)closeAdmin();});
+  if(location.hash==='#admin')setTimeout(openAdmin,300);
+  function show(id){['adLogin','adForgot','adPanel'].forEach(function(x){document.getElementById(x).hidden=(x!==id);});}
+  function showLogin(){show('adLogin');document.getElementById('adLoginMsg').textContent='';document.getElementById('adPass').value='';}
+  function showForgot(){show('adForgot');document.getElementById('forgotStep1').hidden=false;document.getElementById('forgotStep2').hidden=true;document.getElementById('fgMsg').textContent='';document.getElementById('fgEmail').value=STATE.email;}
+  function backToLogin(){showLogin();}
+  function adminLogin(){
+    var pw=document.getElementById('adPass').value, m=document.getElementById('adLoginMsg');
+    m.style.color='#6c7285';m.textContent='Signing in…';
+    api('/api/login',{password:pw}).then(function(j){
+      if(j.ok){AUTH_PW=pw;openPanel();}
+      else if(j._s===401){m.style.color='#c0392b';m.textContent='Incorrect password.';}
+      else offlineLogin(pw,m);
+    }).catch(function(){offlineLogin(pw,m);});
+  }
+  function offlineLogin(pw,m){ if(pw===(localStorage.getItem('kairos_pw')||'zenzone2026')){AUTH_PW=pw;m.textContent='';openPanel();} else {m.style.color='#c0392b';m.textContent='Incorrect password.';} }
+  function adminLogout(){AUTH_PW='';showLogin();}
+  function fillPanel(){
+    var s=STATE;
+    s_phone.value=s.phone;s_email.value=s.email;s_address.value=s.address;s_hours.value=s.hours;s_notify.value=s.notify||'info@zenzonepsychiatry.com';
+    s_pvName.value=s.pvName;s_pvCred.value=s.pvCred;s_pvBio.value=s.pvBio;
+    document.getElementById('pvThumb').src=s.headshot||'assets/img/telehealth1.jpg';
+    document.getElementById('s_recovery').value=s.email;
+    renderPhotoAdmin();
+  }
+  function openPanel(){
+    show('adPanel');
+    document.getElementById('syncNote').innerHTML='Changes publish <b>live to every visitor</b> through your ZenZone server.';
+    fillPanel(); adTab('contact');
+  }
+  function adTab(t){
+    document.querySelectorAll('.tabs button').forEach(function(b){b.classList.toggle('active',b.dataset.tab===t);});
+    document.querySelectorAll('.tabpane').forEach(function(p){p.classList.toggle('active',p.id==='tab-'+t);});
+    if(t==='messages')loadChats();
+    if(t==='bookings')loadBookings();
+    if(t==='reports')loadReports();
+  }
+  function flash(id,ok,txt){var m=document.getElementById(id);if(!m)return;m.style.color=ok?'#5E6B3F':'#c0392b';m.textContent=txt;setTimeout(function(){if(m.textContent===txt)m.textContent='';},5000);}
+
+  function saveContact(){var s=STATE;s.phone=s_phone.value.trim()||s.phone;s.email=s_email.value.trim()||s.email;s.address=s_address.value.trim();s.hours=s_hours.value.trim();s.notify=s_notify.value.trim()||s.notify;SAVE(s,'contactMsg');}
+  function saveProvider(){var s=STATE;s.pvName=s_pvName.value.trim()||s.pvName;s.pvCred=s_pvCred.value.trim();s.pvBio=s_pvBio.value.trim()||s.pvBio;SAVE(s,'provMsg');}
+
+  function readImg(file,cb){ if(!file)return; if(file.size>3*1024*1024){flash('photoMsg',false,'Image is large (>3MB) — please pick a smaller one.');return;} var r=new FileReader();r.onload=function(){cb(r.result);};r.readAsDataURL(file); }
+  function doUpload(dataUrl,onUrl,onFail){ if(!AUTH_PW)return onFail(dataUrl); api('/api/upload',{password:AUTH_PW,dataUrl:dataUrl}).then(function(j){ if(j.ok&&j.url)onUrl(j.url); else onFail(dataUrl); }).catch(function(){onFail(dataUrl);}); }
+  function uploadHeadshot(inp){ flash('provMsg',true,'Uploading…'); readImg(inp.files[0],function(d){ doUpload(d,function(url){var s=STATE;s.headshot=url;document.getElementById('pvThumb').src=url;SAVE(s,'provMsg');},function(d2){var s=STATE;s.headshot=d2;document.getElementById('pvThumb').src=d2;SAVE(s,'provMsg');}); }); }
+  function removeHeadshot(){var s=STATE;s.headshot='';document.getElementById('pvThumb').src='assets/img/telehealth1.jpg';SAVE(s,'provMsg');}
+
+  function renderPhotoAdmin(){
+    var s=STATE;
+    var H=s.hero||DEF.hero;
+    document.getElementById('heroAdmin').innerHTML=H.map(function(src,i){
+      return '<div class="photorow"><img src="'+esc(src)+'" alt=""><div class="pr-main"><b>Hero photo '+(i+1)+'</b><span>Top-of-page reel</span></div><label class="up">Replace<input type="file" accept="image/*" onchange="replaceHero('+i+',this)"></label>'+(H.length>1?' <button class="cchip" style="background:#f3dede;color:#a33" onclick="removeHero('+i+')">Remove</button>':'')+'</div>';
+    }).join('');
+    document.getElementById('statesAdmin').innerHTML=s.states.map(function(st,i){
+      return '<div class="photorow"><img src="'+esc(st[1])+'" alt=""><div class="pr-main"><b>'+esc(st[0])+'</b><span>'+(st[2]==='soon'?'Coming soon':'Telehealth available')+'</span></div><label class="up">Replace<input type="file" accept="image/*" onchange="replacePhoto(\'states\','+i+',this)"></label></div>';
+    }).join('');
+    document.getElementById('condsAdmin').innerHTML=s.conds.map(function(c,i){
+      return '<div class="photorow"><img src="'+esc(c[2])+'" alt=""><div class="pr-main"><b>'+esc(c[0])+'</b><span>'+esc(c[1])+'</span></div><label class="up">Replace<input type="file" accept="image/*" onchange="replacePhoto(\'conds\','+i+',this)"></label></div>';
+    }).join('');
+  }
+  function replacePhoto(group,i,inp){ flash('photoMsg',true,'Uploading…'); readImg(inp.files[0],function(d){ doUpload(d,function(url){setPhoto(group,i,url);},function(d2){setPhoto(group,i,d2);}); }); }
+  function setPhoto(group,i,v){ var s=STATE; if(group==='states')s.states[i][1]=v; else s.conds[i][2]=v; SAVE(s,'photoMsg'); renderPhotoAdmin(); }
+  function resetPhotos(){var s=STATE;s.states=clone(DEF.states);s.conds=clone(DEF.conds);s.hero=clone(DEF.hero);SAVE(s,'photoMsg');renderPhotoAdmin();}
+  function replaceHero(i,inp){ flash('photoMsg',true,'Uploading…'); readImg(inp.files[0],function(d){ doUpload(d,function(url){setHero(i,url);},function(d2){setHero(i,d2);}); }); }
+  function setHero(i,v){ var s=STATE; if(!s.hero)s.hero=clone(DEF.hero); s.hero[i]=v; SAVE(s,'photoMsg'); renderPhotoAdmin(); }
+  function addHero(inp){ flash('photoMsg',true,'Uploading…'); readImg(inp.files[0],function(d){ doUpload(d,function(url){pushHero(url);},function(d2){pushHero(d2);}); }); }
+  function pushHero(v){ var s=STATE; if(!s.hero)s.hero=clone(DEF.hero); s.hero.push(v); SAVE(s,'photoMsg'); renderPhotoAdmin(); }
+  function removeHero(i){ var s=STATE; if(!s.hero)s.hero=clone(DEF.hero); if(s.hero.length<=1){flash('photoMsg',false,'Keep at least one hero photo.');return;} s.hero.splice(i,1); SAVE(s,'photoMsg'); renderPhotoAdmin(); }
+
+  function changePw(){
+    var cur=document.getElementById('s_cur').value, nw=document.getElementById('s_new').value, nw2=document.getElementById('s_new2').value;
+    if(cur!==AUTH_PW)return flash('pwMsg',false,'Current password is incorrect.');
+    if(nw.length<4)return flash('pwMsg',false,'New password must be at least 4 characters.');
+    if(nw!==nw2)return flash('pwMsg',false,'New passwords do not match.');
+    api('/api/password',{password:AUTH_PW,newPassword:nw}).then(function(j){
+      if(j.ok){AUTH_PW=nw;try{localStorage.setItem('kairos_pw',nw);}catch(e){} document.getElementById('s_cur').value=document.getElementById('s_new').value=document.getElementById('s_new2').value=''; flash('pwMsg',true,'Password updated for all admins.');}
+      else flash('pwMsg',false,'Could not update password ('+(j.error||'')+').');
+    }).catch(function(){ try{localStorage.setItem('kairos_pw',nw);}catch(e){} AUTH_PW=nw; flash('pwMsg',true,'Password updated on this device (offline).'); });
+  }
+  function saveRecovery(){var e=document.getElementById('s_recovery').value.trim();if(!/.+@.+\..+/.test(e))return flash('recMsg',false,'Enter a valid email.');api('/api/recovery',{password:AUTH_PW,email:e}).then(function(j){flash('recMsg',!!j.ok,j.ok?'Recovery email saved.':'Could not save.');}).catch(function(){flash('recMsg',false,'Offline — try again when connected.');});}
+
+  /* forgot password -> server emails a 6-digit code */
+  function sendReset(){
+    var email=document.getElementById('fgEmail').value.trim(), m=document.getElementById('fgMsg');
+    if(!/.+@.+\..+/.test(email))return (m.style.color='#c0392b',m.textContent='Enter a valid email.');
+    m.style.color='#6c7285';m.textContent='Sending your reset code…';
+    api('/api/request-reset',{email:email}).then(function(){
+      document.getElementById('forgotStep1').hidden=true;document.getElementById('forgotStep2').hidden=false;
+      m.style.color='#5E6B3F';m.textContent='If that address is your recovery email, a 6‑digit code is on its way. Check inbox & spam. (First‑time use asks you to confirm the address once.)';
+    }).catch(function(){ m.style.color='#c0392b';m.textContent='Could not reach the server — check your connection and try again.'; });
+  }
+  function confirmReset(){
+    var m=document.getElementById('fgMsg');
+    var email=document.getElementById('fgEmail').value.trim(), code=document.getElementById('fgCode').value.trim(), nw=document.getElementById('fgNew').value;
+    if(nw.length<4)return (m.style.color='#c0392b',m.textContent='New password must be at least 4 characters.');
+    m.style.color='#6c7285';m.textContent='Checking…';
+    api('/api/reset',{email:email,code:code,newPassword:nw}).then(function(j){
+      if(j.ok){m.style.color='#5E6B3F';m.textContent='Password reset! You can sign in now.';setTimeout(showLogin,1400);}
+      else {m.style.color='#c0392b';m.textContent=(j.error==='expired'?'Code expired — request a new one.':'Incorrect code or email.');}
+    }).catch(function(){ m.style.color='#c0392b';m.textContent='Could not reach the server.'; });
+  }
+
+  /* ---------- chatbot (lead capture) ---------- */
+  document.getElementById('chatMark').innerHTML=markSVG('c');
+  var chatId=null, chatMsgs=[], chatLead=null, chatStarted=false, chatSeeded=false;
+  var FAQCHIPS=[{k:'services',t:'Services'},{k:'insurance',t:'Insurance'},{k:'tele',t:'Telehealth & states'},{k:'conditions',t:'What we treat'},{k:'book',t:'Book a visit'},{k:'human',t:'Call me'}];
+  function toggleChat(){ var w=document.getElementById('chatwin'); var open=w.classList.toggle('open'); document.getElementById('chatfab').classList.toggle('hide',open); if(open&&!chatSeeded){chatSeeded=true; botSay("Hi! I'm the ZenZone assistant 👋  I can help with services, insurance, telehealth and booking. To start, could I get your details so our care team can follow up?");} if(open&&chatStarted)setTimeout(function(){var t=document.getElementById('c_text');t&&t.focus();},120); }
+  function renderChat(chips){
+    var b=document.getElementById('chatbody');
+    b.innerHTML=chatMsgs.map(function(m){return '<div class="cmsg '+(m.from==='bot'?'bot':'user')+'">'+esc(m.text)+'</div>';}).join('')+(chips?('<div class="cchips">'+chips.map(function(c){return '<button class="cchip" onclick="chatChip(\''+c.k+'\')">'+esc(c.t)+'</button>';}).join('')+'</div>'):'');
+    b.scrollTop=b.scrollHeight;
+  }
+  function botSay(t,chips){ chatMsgs.push({from:'bot',text:t,at:Date.now()}); renderChat(chips); }
+  function userSay(t){ chatMsgs.push({from:'user',text:t,at:Date.now()}); renderChat(); persistChat(); }
+  function startChat(){
+    var n=document.getElementById('c_name').value.trim(), e=document.getElementById('c_email').value.trim(), p=document.getElementById('c_phone').value.trim(), m=document.getElementById('cgateMsg');
+    if(!n||!e||!p){m.style.color='#c0392b';m.textContent='Please add your name, email and phone.';return;}
+    if(!/.+@.+\..+/.test(e)){m.style.color='#c0392b';m.textContent='Please enter a valid email.';return;}
+    chatLead={name:n,email:e,phone:p}; chatStarted=true;
+    document.getElementById('chatGate').hidden=true; document.getElementById('chatInputRow').hidden=false;
+    botSay('Thanks, '+n.split(' ')[0]+'! How can we help today?', FAQCHIPS);
+    persistChat(); setTimeout(function(){document.getElementById('c_text').focus();},120);
+  }
+  function chatChip(k){ var map={services:'What services do you offer?',insurance:'Do you take insurance?',tele:'Do you offer telehealth?',conditions:'What do you treat?',book:'How do I book?',human:'Please have someone call me.'}; userSay(map[k]||k); setTimeout(function(){botReply(k);},420); }
+  function sendChat(){ var i=document.getElementById('c_text'); var t=i.value.trim(); if(!t)return; i.value=''; userSay(t); setTimeout(function(){botReply(classify(t));},420); }
+  function classify(t){ t=t.toLowerCase(); if(/insur|aetna|cigna|blue|united|optum|oscar|cost|pay|price|self.?pay/.test(t))return 'insurance'; if(/tele|video|state|texas|washington|online|virtual|where/.test(t))return 'tele'; if(/book|appoint|schedule|consult|availab/.test(t))return 'book'; if(/hour|open|time|when/.test(t))return 'hours'; if(/anxiet|depress|adhd|bipolar|ptsd|trauma|ocd|insomnia|grief|stress|burnout|mood|treat|condition/.test(t))return 'conditions'; if(/service|help|offer|medication|therapy|evaluat|counsel/.test(t))return 'services'; if(/human|person|call|someone|speak|talk|agent|reach/.test(t))return 'human'; return 'default'; }
+  function botReply(k){
+    var s=STATE;
+    var R={
+      services:'We provide psychiatric evaluations, medication management, and therapy & counseling for adolescents, adults and older adults — by secure telehealth with May Akalemeaku, DNP, PMHNP.',
+      insurance:'We accept many major plans (Aetna, BCBS, Cigna, UnitedHealthcare, Optum, Oscar) and welcome self‑pay with clear, upfront pricing. Share your plan when booking and we’ll verify your benefits.',
+      tele:'Yes — secure video visits are available throughout California, with evening and Saturday appointments. Tell us where you’re located and we’ll confirm availability.',
+      conditions:'We treat anxiety, depression, ADHD, bipolar disorder, PTSD & trauma, OCD, insomnia, stress & burnout, grief & loss, and more.',
+      book:'You can tap “Book now” at the top of the page, call '+s.phone+', or share a preferred time here and our team will confirm with you.',
+      hours:'Our hours are '+s.hours+'. You can request a visit anytime and we’ll follow up.',
+      human:'Of course'+(chatLead?', '+chatLead.name.split(' ')[0]:'')+' — our team will reach out'+(chatLead?' at '+chatLead.phone:'')+' shortly. You can also call '+s.phone+'.',
+      default:'Thanks for your message — our care team will follow up with you personally. Meanwhile I can help with services, insurance, telehealth or booking.'
+    };
+    botSay(R[k]||R.default, FAQCHIPS); persistChat();
+  }
+  function persistChat(){ if(!chatLead)return; api('/api/chat',{id:chatId,name:chatLead.name,email:chatLead.email,phone:chatLead.phone,msgs:chatMsgs}).then(function(j){ if(j&&j.id)chatId=j.id; }).catch(function(){}); }
+
+  /* ---------- admin: captured chat leads ---------- */
+  function loadChats(){
+    var box=document.getElementById('chatsAdmin'); box.innerHTML='<p style="color:var(--mute);font-size:13px">Loading…</p>';
+    api('/api/chats',{password:AUTH_PW}).then(function(j){
+      if(!j.ok){box.innerHTML='<p style="color:#c0392b;font-size:13px">Could not load messages.</p>';return;}
+      if(!j.chats||!j.chats.length){box.innerHTML='<p style="color:var(--mute);font-size:13px">No chat messages yet. Leads from the site chat will appear here.</p>';return;}
+      box.innerHTML=j.chats.map(function(c){
+        var when=''; try{when=new Date(c.upd||c.at).toLocaleString();}catch(e){}
+        var convo=(c.msgs||[]).map(function(m){return '<div style="font-size:12.5px;margin:3px 0;color:'+(m.from==='bot'?'#6c7285':'#1E2A4A')+'"><b>'+(m.from==='bot'?'ZenZone':esc((c.name||'Visitor').split(' ')[0]))+':</b> '+esc(m.text)+'</div>';}).join('');
+        return '<div class="photorow" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;gap:10px;align-items:flex-start"><div class="pr-main"><b>'+esc(c.name||'Visitor')+'</b><span>'+esc(c.email||'')+' · '+esc(c.phone||'')+'<br>'+when+'</span></div><button class="cchip" style="background:#f3dede;color:#a33" onclick="delChat(\''+esc(c.id)+'\')">Delete</button></div><div style="border-top:1px solid var(--line);padding-top:6px;max-height:150px;overflow:auto">'+convo+'</div></div>';
+      }).join('');
+    }).catch(function(){box.innerHTML='<p style="color:#c0392b;font-size:13px">Offline — could not load messages.</p>';});
+  }
+  function delChat(id){ api('/api/chat-delete',{password:AUTH_PW,id:id}).then(function(){loadChats();}).catch(function(){}); }
+
+  /* ---------- admin: bookings ---------- */
+  function loadBookings(){
+    var box=document.getElementById('bookingsAdmin'); box.innerHTML='<p style="color:var(--mute);font-size:13px">Loading…</p>';
+    api('/api/bookings',{password:AUTH_PW}).then(function(j){
+      if(!j.ok){box.innerHTML='<p style="color:#c0392b;font-size:13px">Could not load bookings.</p>';return;}
+      if(!j.bookings||!j.bookings.length){box.innerHTML='<p style="color:var(--mute);font-size:13px">No booking requests yet. New bookings from the site will appear here.</p>';return;}
+      box.innerHTML=j.bookings.map(function(b){
+        var when=''; try{when=new Date(b.at).toLocaleString();}catch(e){}
+        var rows=[['For',b.forWhom],['Preferred date',b.date],['Visit',b.visit],['State',b.state],['Notes',b.concern]].filter(function(r){return r[1];}).map(function(r){return '<div style="font-size:12.5px;color:#434a5e"><b style="color:#1E2A4A">'+r[0]+':</b> '+esc(r[1])+'</div>';}).join('');
+        return '<div class="photorow" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;gap:10px;align-items:flex-start"><div class="pr-main"><b>'+esc(b.name)+'</b><span>'+esc(b.email||'')+' · '+esc(b.phone||'')+'<br>'+when+'</span></div><button class="cchip" style="background:#f3dede;color:#a33" onclick="delBooking(\''+esc(b.id)+'\')">Delete</button></div><div style="border-top:1px solid var(--line);padding-top:6px">'+rows+'</div></div>';
+      }).join('');
+    }).catch(function(){box.innerHTML='<p style="color:#c0392b;font-size:13px">Offline — could not load bookings.</p>';});
+  }
+  function delBooking(id){ api('/api/booking-delete',{password:AUTH_PW,id:id}).then(function(){loadBookings();}).catch(function(){}); }
+
+  /* ---------- admin: analytics + lead report ---------- */
+  function rstat(v,l){ return '<div class="rstat"><b>'+v+'</b><span>'+l+'</span></div>'; }
+  function loadReports(){
+    var a=document.getElementById('anaStats'); a.innerHTML=rstat('…','loading');
+    document.getElementById('anaChart').innerHTML=''; document.getElementById('leadStats').innerHTML=''; document.getElementById('leadList').innerHTML='';
+    api('/api/analytics',{password:AUTH_PW}).then(function(j){
+      if(!j.ok){a.innerHTML=rstat('—','unavailable');return;}
+      a.innerHTML=rstat(j.totalViews||0,'Total views')+rstat(j.totalVisitors||0,'Visitors')+rstat((j.today&&j.today.views)||0,'Today')+rstat((j.week&&j.week.views)||0,'Last 7 days');
+      var mx=1; (j.days||[]).forEach(function(d){ if(d.views>mx)mx=d.views; });
+      var bars=(j.days||[]).map(function(d,i){ var h=Math.round((d.views/mx)*100); return '<div class="rbar'+(i===j.days.length-1?' hi':'')+'" style="height:'+Math.max(h,2)+'%" title="'+d.date+': '+d.views+' views, '+d.visitors+' visitors"></div>'; }).join('');
+      var labels=(j.days||[]).map(function(d,i){ return '<span>'+((i%2===1)?d.date.slice(5):'')+'</span>'; }).join('');
+      document.getElementById('anaChart').innerHTML='<div class="rchart"><div class="rbars">'+bars+'</div><div class="rlabels">'+labels+'</div><div style="font-size:11px;color:var(--mute);margin-top:6px">Daily page views — last 14 days</div></div>';
+      var totalLeads=(j.chatLeads||0)+(j.bookings||0);
+      var conv=j.totalVisitors? Math.round((j.bookings/j.totalVisitors)*100):0;
+      document.getElementById('leadStats').innerHTML=rstat(totalLeads,'Total leads')+rstat(j.chatLeads||0,'Chat leads')+rstat(j.bookings||0,'Bookings')+rstat(conv+'%','Visit→book');
+      var ll=document.getElementById('leadList');
+      if(!j.recentLeads||!j.recentLeads.length){ ll.innerHTML='<p style="color:var(--mute);font-size:13px">No leads captured yet. Chat and booking leads will appear here.</p>'; }
+      else ll.innerHTML=j.recentLeads.map(function(L){ var when=''; try{when=new Date(L.at).toLocaleDateString();}catch(e){} return '<div class="leadrow"><span class="src '+(L.source==='Booking'?'Booking':'Chat')+'">'+esc(L.source)+'</span><div style="flex:1;min-width:0"><b style="font-size:14px;color:var(--navy);font-family:var(--ff-d)">'+esc(L.name||'Visitor')+'</b><span style="font-size:12px;color:var(--mute);display:block">'+esc(L.email||'')+' · '+esc(L.phone||'')+' · '+when+'</span></div></div>'; }).join('');
+    }).catch(function(){ a.innerHTML=rstat('—','offline'); });
+  }
 </script>
 </body>
 </html>
