@@ -10,10 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --beige:#F4ECDD; --beige2:#EFE4D0; --cream:#FBF6EC; --paper:#ffffff;
-    --navy:#1E2A4A; --navy2:#2A3A62; --navy-deep:#141d36;
-    --olive:#5E6B3F; --olive2:#77854f; --olive-soft:#E7E7D3;
-    --ink:#2a3042; --mute:#6c7285; --line:#e4ddcc; --gold:#C2A15A;
+    --beige:#EDF4E9; --beige2:#E2EDDD; --cream:#F7FBF4; --paper:#ffffff;
+    --navy:#27493C; --navy2:#345B49; --navy-deep:#163026;
+    --olive:#5E8A63; --olive2:#6f9a73; --olive-soft:#DBEAD4;
+    --ink:#243029; --mute:#5f7064; --line:#dde7d7; --gold:#C2A15A;
     --ff-d:'Fraunces',Georgia,serif; --ff-b:'Inter',system-ui,-apple-system,Arial,sans-serif;
     color-scheme:light;
   }
@@ -405,7 +405,7 @@
 
 <section class="sec" id="about">
   <div class="wrap about">
-    <div class="ph"><img src="assets/img/about-clinician.jpg" alt="May Akalemeaku, DNP, PMHNP, in an unhurried consultation with a client" loading="lazy"></div>
+    <div class="ph"><img src="assets/provider-banner.jpg" alt="May Akalemeaku, DNP, PMHNP — ZenZone Psychiatry" style="object-position:center top" loading="lazy"></div>
     <div>
       <span class="eyebrow">About ZenZone Psychiatry</span>
       <h2>A calm place to heal — wherever you are.</h2>
@@ -735,7 +735,7 @@
   var heroTimer=null;
   function renderHero(s){
     var f=document.getElementById('heroReel'); if(!f)return;
-    var H=(s&&s.hero&&s.hero.length)?s.hero:['assets/img/hero1.jpg','assets/img/hero2.jpg','assets/img/hero3.jpg','assets/img/hero4.jpg','assets/img/hero5.jpg'];
+    var H=(s&&s.hero&&s.hero.length)?s.hero:['assets/img/orig-banner1.jpg','assets/img/orig-banner2.jpg','assets/img/orig-banner3.jpg','assets/img/hero3.jpg','assets/img/hero5.jpg'];
     f.innerHTML=H.map(function(src,i){return '<img src="'+String(src).replace(/"/g,'&quot;')+'" alt="A warm moment of care at ZenZone" class="'+(i===0?'on':'')+'">';}).join('');
     var imgs=f.querySelectorAll('img'), idx=0;
     if(heroTimer){clearInterval(heroTimer);heroTimer=null;}
@@ -752,7 +752,7 @@
     address:'Secure telehealth by appointment · All of California', hours:'Mon–Sat · Evening & Saturday appointments',
     pvName:'May Akalemeaku, DNP, PMHNP', pvCred:'Psychiatric Mental Health Nurse Practitioner — Board Certified · California',
     pvBio:document.getElementById('pvBio').textContent, headshot:'assets/provider-banner.jpg',
-    hero:['assets/img/hero1.jpg','assets/img/hero2.jpg','assets/img/hero3.jpg','assets/img/hero4.jpg','assets/img/hero5.jpg'],
+    hero:['assets/img/orig-banner1.jpg','assets/img/orig-banner2.jpg','assets/img/orig-banner3.jpg','assets/img/hero3.jpg','assets/img/hero5.jpg'],
     states:[['Los Angeles','assets/img/land3.jpg','live'],['San Diego','assets/img/land2.jpg','live'],['San Francisco Bay','assets/img/land1.jpg','live'],['Sacramento','assets/img/land4.jpg','live'],['Inland Empire · Ontario','assets/img/land1.jpg','live']],
     conds:[['Anxiety','Worry, panic & unease','assets/img/cnd1.jpg'],['Depression','Low mood & loss of joy','assets/img/cnd2.jpg'],['ADHD','Focus & attention','assets/img/cnd3.jpg'],['Bipolar Disorder','Mood highs & lows','assets/img/cnd4.jpg'],['PTSD & Trauma','Healing from the past','assets/img/cnd5.jpg'],['OCD','Intrusive thoughts','assets/img/cnd6.jpg'],['Insomnia','Rest & sleep','assets/img/cnd7.jpg'],['Stress & Burnout','Overwhelm & fatigue','assets/img/cnd8.jpg'],['Grief & Loss','Moving through sorrow','assets/img/cnd9.jpg'],['Mood Disorders','Steadier days','assets/img/cnd10.jpg']],
     selfpay:[{id:'eval',label:'Psychiatric Initial Evaluation',desc:'45–60 min · new patients',amount:35000},{id:'followup',label:'Psychiatric Follow‑Up',desc:'20–30 min · medication management',amount:20000},{id:'thereval',label:'Psychotherapy Initial Evaluation',desc:'45 min',amount:25000},{id:'therapy',label:'Psychotherapy Follow‑Up',desc:'20–30 min',amount:15000}]
