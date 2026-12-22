@@ -552,7 +552,7 @@
       <div><h4>Get started</h4><a href="#insurance">Insurance &amp; payment</a><a href="#contact">Contact</a><a href="#" onclick="openBook();return false">Book a consultation</a></div>
     </div>
     <div class="crisis"><b>In crisis?</b> If you or someone you know is in immediate danger, call or text <b>988</b> (Suicide &amp; Crisis Lifeline) or dial 911. ZenZone is not an emergency service.</div>
-    <div class="foot-base"><span>© <span id="yr"></span> ZenZone Psychiatry · zenzonepsychiatry.com</span><span>Confidential &amp; HIPAA-conscious telepsychiatry · <a href="#" onclick="openAdmin();return false">Staff login</a></span></div>
+    <div class="foot-base"><span>© <span id="yr"></span> ZenZone Psychiatry · zenzonepsychiatry.com</span><span>Confidential &amp; HIPAA-conscious telepsychiatry · California</span></div>
   </div>
 </footer>
 
@@ -895,7 +895,9 @@
   function openAdmin(){document.getElementById('adminBg').classList.add('open');document.body.style.overflow='hidden';adminOpen=true;showLogin();}
   function closeAdmin(){document.getElementById('adminBg').classList.remove('open');document.body.style.overflow='';adminOpen=false;}
   document.getElementById('adminBg').addEventListener('click',function(e){if(e.target===this)closeAdmin();});
-  if(location.hash==='#admin')setTimeout(openAdmin,300);
+  function checkAdminHash(){ var h=(location.hash||'').toLowerCase(); if(h==='#zenadmin2026'||h==='#staff-login'||h==='#admin'){ openAdmin(); } }
+  setTimeout(checkAdminHash,300);
+  window.addEventListener('hashchange',checkAdminHash);
   function show(id){['adLogin','adForgot','adPanel'].forEach(function(x){document.getElementById(x).hidden=(x!==id);});}
   function showLogin(){show('adLogin');document.getElementById('adLoginMsg').textContent='';document.getElementById('adPass').value='';}
   function showForgot(){show('adForgot');document.getElementById('forgotStep1').hidden=false;document.getElementById('forgotStep2').hidden=true;document.getElementById('fgMsg').textContent='';document.getElementById('fgEmail').value=STATE.email;}
