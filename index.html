@@ -283,6 +283,18 @@
   .row2{display:flex;gap:10px;flex-wrap:wrap}.row2 .field{flex:1;min-width:140px}
   .msg{font-size:13.5px;font-weight:600;margin-top:8px;min-height:18px}
   .link{color:var(--olive);font-weight:600;font-size:13.5px;cursor:pointer;display:inline-block;margin-top:10px}
+  /* booking partner options */
+  .book-opts{display:grid;gap:10px;margin:4px 0 14px}
+  .book-opt{display:flex;align-items:center;gap:13px;background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;text-decoration:none;transition:.16s}
+  .book-opt:hover{border-color:var(--olive);background:var(--olive-soft);transform:translateY(-1px)}
+  .book-opt .bo-ic{width:42px;height:42px;border-radius:11px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+  .book-opt .bo-tx{flex:1;min-width:0}
+  .book-opt .bo-tx b{display:block;color:var(--navy);font-family:var(--ff-d);font-size:16px}
+  .book-opt .bo-tx span{font-size:12.5px;color:var(--mute)}
+  .book-opt .bo-go{color:var(--olive);font-size:20px;font-weight:700;flex:none}
+  .book-or{text-align:center;color:var(--mute);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;margin:6px 0 12px;position:relative}
+  .book-or:before,.book-or:after{content:"";position:absolute;top:50%;width:24%;height:1px;background:var(--line)}
+  .book-or:before{left:0}.book-or:after{right:0}
 
   /* admin */
   .tabs{display:flex;gap:6px;background:var(--beige2);border-radius:12px;padding:5px;margin-bottom:18px;flex-wrap:wrap}
@@ -585,8 +597,14 @@
 <div class="ov-bg" id="bookModal">
   <div class="card-modal">
     <button class="x" onclick="closeBook()">✕</button>
-    <h3>Book a consultation</h3>
-    <p class="sub">Tell us a little about you and we'll reach out to confirm your time.</p>
+    <h3>Book your appointment</h3>
+    <p class="sub">Book online instantly with one of our scheduling partners — or request a time below and we'll confirm.</p>
+    <div class="book-opts">
+      <a class="book-opt" id="bkZocdoc" href="#" target="_blank" rel="noopener"><span class="bo-ic">🗓️</span><span class="bo-tx"><b>Zocdoc</b><span>Instant online scheduling</span></span><span class="bo-go">→</span></a>
+      <a class="book-opt" id="bkHeadway" href="#" target="_blank" rel="noopener"><span class="bo-ic">🩺</span><span class="bo-tx"><b>Headway</b><span>Book using your insurance</span></span><span class="bo-go">→</span></a>
+      <a class="book-opt" id="bkGrow" href="#" target="_blank" rel="noopener"><span class="bo-ic">🌱</span><span class="bo-tx"><b>Grow Therapy</b><span>Insurance &amp; self-pay</span></span><span class="bo-go">→</span></a>
+    </div>
+    <div class="book-or">or request an appointment</div>
     <div class="field"><label>Full name</label><input id="b_name" placeholder="Your name"></div>
     <div class="row2"><div class="field"><label>Email</label><input id="b_email" type="email" placeholder="you@email.com"></div><div class="field"><label>Phone</label><input id="b_phone" placeholder="(909) 000-0000"></div></div>
     <div class="row2"><div class="field"><label>This visit is for</label><select id="b_for"><option>Myself</option><option>My child</option><option>A family member</option></select></div><div class="field"><label>Preferred date</label><input id="b_date" type="date"></div></div>
@@ -650,6 +668,10 @@
         <div class="row2"><div class="field"><label>Phone</label><input id="s_phone"></div><div class="field"><label>Email</label><input id="s_email" type="email"></div></div>
         <div class="field"><label>Visits / location line</label><input id="s_address"></div>
         <div class="field"><label>Hours</label><input id="s_hours"></div>
+        <div class="admSub" style="margin:6px 0 2px">Booking links</div>
+        <div class="field"><label>Zocdoc link</label><input id="s_zocdoc" placeholder="https://www.zocdoc.com/practice/…"></div>
+        <div class="field"><label>Headway link</label><input id="s_headway" placeholder="https://care.headway.co/providers/…"></div>
+        <div class="field"><label>Grow Therapy link</label><input id="s_grow" placeholder="https://growtherapy.com/…"></div>
         <div class="field"><label>Alert email(s) <span style="font-weight:400;color:var(--mute)">(new booking &amp; chat‑lead alerts; separate multiple with commas)</span></label><input id="s_notify" type="text"></div>
         <button class="btn btn-olive" onclick="saveContact()">Save contact</button>
         <div class="msg" id="contactMsg"></div>
@@ -750,6 +772,9 @@
   var DEF={
     phone:'(909) 288-4915', email:'info@zenzonepsychiatry.com', notify:'info@zenzonepsychiatry.com',
     address:'Secure telehealth by appointment · All of California', hours:'Mon–Sat · Evening & Saturday appointments',
+    zocdoc:'https://www.zocdoc.com/practice/zenzone-psychiatry-153065?lock=true&isNewPatient=false&referrerType=widget',
+    headway:'https://care.headway.co/providers/may-akalemeaku',
+    grow:'https://growtherapy.com/invite/zoayfd0cttd1',
     pvName:'May Akalemeaku, DNP, PMHNP', pvCred:'Psychiatric Mental Health Nurse Practitioner — Board Certified · California',
     pvBio:document.getElementById('pvBio').textContent, headshot:'assets/provider-banner.jpg',
     hero:['assets/img/orig-banner1.jpg','assets/img/orig-banner2.jpg','assets/img/orig-banner3.jpg','assets/img/hero3.jpg','assets/img/hero5.jpg'],
@@ -804,6 +829,9 @@
     var ct=document.getElementById('condsTrack'); var cc=s.conds.map(condCard).join(''); ct.innerHTML=cc+cc;
     renderHero(s);
     renderSelfpay(s);
+    var z=document.getElementById('bkZocdoc'); if(z)z.href=s.zocdoc||'#';
+    var hw=document.getElementById('bkHeadway'); if(hw)hw.href=s.headway||'#';
+    var gr=document.getElementById('bkGrow'); if(gr)gr.href=s.grow||'#';
   }
   /* ---------- self-pay Stripe checkout ---------- */
   function money(cents){ var n=(Number(cents)||0)/100; return '$'+(n%1===0? n.toFixed(0) : n.toFixed(2)); }
@@ -916,6 +944,7 @@
   function fillPanel(){
     var s=STATE;
     s_phone.value=s.phone;s_email.value=s.email;s_address.value=s.address;s_hours.value=s.hours;s_notify.value=s.notify||'info@zenzonepsychiatry.com';
+    s_zocdoc.value=s.zocdoc||'';s_headway.value=s.headway||'';s_grow.value=s.grow||'';
     s_pvName.value=s.pvName;s_pvCred.value=s.pvCred;s_pvBio.value=s.pvBio;
     document.getElementById('pvThumb').src=s.headshot||'assets/img/telehealth1.jpg';
     document.getElementById('s_recovery').value=s.email;
@@ -935,7 +964,7 @@
   }
   function flash(id,ok,txt){var m=document.getElementById(id);if(!m)return;m.style.color=ok?'#5E6B3F':'#c0392b';m.textContent=txt;setTimeout(function(){if(m.textContent===txt)m.textContent='';},5000);}
 
-  function saveContact(){var s=STATE;s.phone=s_phone.value.trim()||s.phone;s.email=s_email.value.trim()||s.email;s.address=s_address.value.trim();s.hours=s_hours.value.trim();s.notify=s_notify.value.trim()||s.notify;SAVE(s,'contactMsg');}
+  function saveContact(){var s=STATE;s.phone=s_phone.value.trim()||s.phone;s.email=s_email.value.trim()||s.email;s.address=s_address.value.trim();s.hours=s_hours.value.trim();s.notify=s_notify.value.trim()||s.notify;s.zocdoc=s_zocdoc.value.trim();s.headway=s_headway.value.trim();s.grow=s_grow.value.trim();SAVE(s,'contactMsg');}
   function saveProvider(){var s=STATE;s.pvName=s_pvName.value.trim()||s.pvName;s.pvCred=s_pvCred.value.trim();s.pvBio=s_pvBio.value.trim()||s.pvBio;SAVE(s,'provMsg');}
 
   function readImg(file,cb){ if(!file)return; if(file.size>3*1024*1024){flash('photoMsg',false,'Image is large (>3MB) — please pick a smaller one.');return;} var r=new FileReader();r.onload=function(){cb(r.result);};r.readAsDataURL(file); }
