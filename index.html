@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ZenZone Psychiatry — Telehealth Psychiatry across California</title>
+<meta name="description" content="ZenZone Psychiatry — compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP. Psychiatric evaluations, medication management, ADHD, anxiety, depression and more. Evening & Saturday telehealth appointments.">
+<meta name="theme-color" content="#3f5c45">
+<meta property="og:title" content="ZenZone Psychiatry — Telehealth Psychiatry across California">
+<meta property="og:description" content="Compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP-BC.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/main-logo.png">
+<link rel="apple-touch-icon" href="assets/main-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --sage:#9db89a;--sage2:#bcd2b8;--sage-soft:#e8f0e5;
+    --green:#3f5c45;--green2:#2e4633;--green3:#213a2b;
+    --cream:#f6f4ee;--warm:#faf8f3;--paper:#fff;
+    --ink:#253026;--muted:#5f6b60;--muted2:#8a948a;--line:#e4e8df;--line2:#eef1ea;
+    --gold:#c0a062;--gold-dk:#9a7e46;
+    --serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,Arial,sans-serif;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+  body{font-family:var(--sans);color:var(--ink);background:var(--warm);line-height:1.65;-webkit-text-size-adjust:100%}
+  img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--green2)}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  section{padding:66px 0}
+  .center{text-align:center}
+  .eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.24em;font-size:11.5px;font-weight:700;color:var(--gold-dk)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 24px;border-radius:40px;border:1.6px solid transparent;cursor:pointer;transition:.2s;font-family:var(--sans)}
+  .btn.green{background:var(--green);color:#fff}.btn.green:hover{background:var(--green2)}
+  .btn.ghost{border-color:var(--green);color:var(--green);background:transparent}.btn.ghost:hover{background:var(--sage-soft)}
+  .btn.light{border-color:rgba(255,255,255,.8);color:#fff;background:transparent}.btn.light:hover{background:rgba(255,255,255,.14)}
+  .btn.gold{background:linear-gradient(135deg,var(--gold),var(--gold-dk));color:#2a2213}
+  /* top bar */
+  .topbar{background:var(--green2);color:#dfe8dc;font-size:13px}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:7px;flex-wrap:wrap}
+  .topbar a{color:#fff;font-weight:600}.topbar .tb-r{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:84px}
+  .brandlogo{height:52px;width:auto}
+  .nav-links{display:flex;align-items:center;gap:24px}
+  .nav-links a{font-size:14.5px;font-weight:600;color:var(--green2)}
+  .nav-links a:hover{color:var(--gold-dk)}
+  .nav-toggle{display:none;background:none;border:none;font-size:25px;color:var(--green);cursor:pointer}
+  /* hero */
+  .hero{position:relative;background:linear-gradient(160deg,#30473a 0%,#263a2e 60%,#1d2f24 100%);color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url('https://images.pexels.com/photos/4098224/pexels-photo-4098224.jpeg?auto=compress&cs=tinysrgb&w=1400') center 30%/cover;opacity:.17}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding-block:72px}
+  .hero .eyebrow{color:var(--sage2)}
+  .hero h1{color:#fff;font-size:clamp(32px,5vw,52px);margin:14px 0 14px;line-height:1.06}
+  .hero p.lede{color:#e7efe4;font-size:17.5px;max-width:40ch;margin-bottom:26px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:26px 26px;backdrop-filter:blur(4px)}
+  .hero-card h3{color:#fff;font-size:21px;margin-bottom:6px}
+  .hero-card p{color:#dbe6d8;font-size:14.5px;margin-bottom:16px}
+  .hero-card .row{display:flex;flex-direction:column;gap:9px}
+  .hero-card .row a{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:15px}
+  .hero-card .ic{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;flex:none}
+  /* stats */
+  .stats{background:var(--sage-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-block:24px}
+  .stat{display:flex;align-items:center;gap:12px}
+  .stat .si{font-size:22px}
+  .stat b{font-family:var(--serif);font-size:18px;color:var(--green2);display:block;line-height:1.1}
+  .stat em{font-style:normal;font-size:12.5px;color:var(--muted);font-weight:600}
+  /* generic section head */
+  .sec-h{text-align:center;max-width:62ch;margin:0 auto 34px}
+  .sec-h h2{font-size:clamp(26px,3.6vw,38px);margin:8px 0 12px}
+  .sec-h p{color:var(--muted);font-size:16.5px}
+  /* about */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+  .about-photo{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(45,70,51,.18);background:var(--sage-soft);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
+  .about-photo img{width:100%;height:100%;object-fit:cover}
+  .about-photo .ph{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--green);padding:26px;text-align:center}
+  .about-photo .ph img{width:160px;height:auto}
+  .about h2{font-size:clamp(25px,3.4vw,34px)}
+  .about .creds{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+  .chip{background:#fff;border:1px solid var(--line);color:var(--green);font-size:13px;font-weight:600;padding:7px 14px;border-radius:30px}
+  .about p{color:var(--muted);margin-bottom:12px;font-size:15.5px}
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;transition:.25s}
+  .svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(45,70,51,.12);border-color:var(--sage)}
+  .svc .ic{width:46px;height:46px;border-radius:12px;background:var(--sage-soft);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
+  .svc h3{font-size:18.5px;color:var(--green2);margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:14px}
+  /* conditions */
+  .cond-bg{background:var(--sage-soft)}
+  .cond{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:60ch;margin:0 auto}
+  .cond span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:9px 17px;font-size:14px;font-weight:600;color:var(--green2)}
+  /* rates */
+  .rates-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
+  table.rates{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  table.rates th{background:var(--green);color:#fff;text-align:left;padding:13px 16px;font-family:var(--sans);font-size:13px;letter-spacing:.02em}
+  table.rates td{padding:13px 16px;border-bottom:1px solid var(--line2);font-size:14.5px;color:var(--ink)}
+  table.rates td .svc-n{font-weight:600;color:var(--green2)}
+  table.rates td .fee{font-family:var(--serif);font-size:19px;color:var(--green);font-weight:600}
+  table.rates tr:last-child td{border-bottom:none}
+  .pay-card{background:var(--green2);color:#fff;border-radius:16px;padding:26px 24px}
+  .pay-card h3{color:#fff;font-size:20px;margin-bottom:8px}
+  .pay-card p{color:#cfe0cc;font-size:14px;margin-bottom:14px}
+  .pay-card .ways{display:flex;gap:10px;flex-wrap:wrap}
+  .pay-card .ways span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:7px 15px;font-size:13px;font-weight:600}
+  /* insurance */
+  .ins-grid{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;max-width:70ch;margin:0 auto}
+  .ins-grid span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 15px;font-size:13.5px;font-weight:600;color:var(--green2)}
+  /* faq */
+  .faq-wrap{max-width:780px;margin:0 auto}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+  .faq summary{list-style:none;cursor:pointer;padding:18px 20px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-weight:600;color:var(--green2);font-size:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .pm{flex:none;width:24px;height:24px;border-radius:50%;background:var(--sage-soft);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:18px;transition:.2s}
+  .faq[open] summary .pm{transform:rotate(45deg)}
+  .faq .ans{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
+  /* booking band */
+  .book-band{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;text-align:center}
+  .book-band h2{color:#fff}
+  .book-band p{color:#d4e2d0;max-width:52ch;margin:12px auto 22px}
+  .book-band .zoc{display:inline-flex;align-items:center;gap:10px}
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  .contact-info .item{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+  .contact-info .ic{width:42px;height:42px;border-radius:12px;background:var(--sage-soft);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
+  .contact-info .item b{display:block;color:var(--green2);font-family:var(--serif);font-size:16px}
+  .contact-info .item span{color:var(--muted);font-size:14.5px}
+  form .field{margin-bottom:14px}
+  form label{display:block;font-size:13px;font-weight:600;color:var(--green2);margin-bottom:5px}
+  form input,form textarea,form select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+  form input:focus,form textarea:focus{outline:none;border-color:var(--sage)}
+  .note{font-size:12.5px;color:var(--muted2)}
+  /* footer */
+  footer{background:var(--green3);color:#c8d6c4;padding:50px 0 26px}
+  footer .fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
+  footer img{height:54px;width:auto;background:#fff;border-radius:12px;padding:8px}
+  footer h4{font-family:var(--serif);color:#fff;font-size:18px;margin-bottom:12px}
+  footer a{color:#c8d6c4;font-size:14px;line-height:2}footer a:hover{color:#fff}
+  .crisis{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 16px;font-size:13px;color:#dbe6d7;margin-top:22px}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:12.5px;color:#9db89a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:var(--green2);color:#fff;padding:12px 20px;border-radius:30px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media(max-width:900px){
+    .hero .wrap,.about-grid,.rates-grid,.contact-grid{grid-template-columns:1fr}
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .stats .wrap{grid-template-columns:1fr 1fr}
+    footer .fgrid{grid-template-columns:1fr}
+    .nav-links{position:fixed;inset:84px 0 auto 0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);display:none;padding:8px 0}
+    .nav-links.open{display:flex}.nav-links a{width:100%;padding:14px 22px;border-top:1px solid var(--line2)}
+    .nav-links .btn{margin:12px 22px}
+    .nav-toggle{display:block}
+  }
+  @media(max-width:560px){.svc-grid{grid-template-columns:1fr}.stats .wrap{grid-template-columns:1fr 1fr}section{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar"><div class="wrap">
+  <span>🌿 Compassionate telepsychiatry across California · Evening &amp; Saturday appointments</span>
+  <div class="tb-r">
+    <a id="tbPhone" href="tel:+19092884915">📞 (909) 288-4915</a>
+    <a id="tbEmail" href="mailto:info@zenzonepsychiatry.com">✉ info@zenzonepsychiatry.com</a>
+  </div>
+</div></div>
+
+<!-- NAV -->
+<header class="nav"><div class="wrap nav-in">
+  <a href="#top" aria-label="ZenZone Psychiatry home"><img src="assets/main-logo.png" alt="ZenZone Psychiatry" class="brandlogo"></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#rates">Rates</a>
+    <a href="#insurance">Insurance</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#" class="btn green" id="navBook">Book Now</a>
+  </nav>
+  <button class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</div></header>
+
+<!-- HERO -->
+<section class="hero" id="top"><div class="hero-bg" id="heroBg"></div><div class="wrap">
+  <div>
+    <span class="eyebrow">Telehealth Psychiatry · All of California</span>
+    <h1>Precision-driven care for a calmer mind.</h1>
+    <p class="lede">At ZenZone Psychiatry, compassionate, evidence-based telepsychiatry meets you where you are — with clear diagnoses, thoughtful medication management and care built around you.</p>
+    <div class="hero-cta">
+      <a href="#" class="btn gold" id="heroBook">Book an appointment</a>
+      <a href="#" class="btn light" id="heroCall">Call (909) 288-4915</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>Start when you're ready</h3>
+    <p>Secure video visits from anywhere in California. New patients welcome.</p>
+    <div class="row">
+      <a href="#" id="hcBook"><span class="ic">🗓️</span> Book online (Zocdoc)</a>
+      <a id="hcPhone" href="tel:+19092884915"><span class="ic">📞</span> (909) 288-4915</a>
+      <a id="hcEmail" href="mailto:info@zenzonepsychiatry.com"><span class="ic">✉️</span> info@zenzonepsychiatry.com</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- STATS -->
+<div class="stats"><div class="wrap">
+  <div class="stat"><span class="si">💻</span><div><b>100% Telehealth</b><em>Secure video visits</em></div></div>
+  <div class="stat"><span class="si">🌙</span><div><b>Evening &amp; Saturday</b><em>Flexible scheduling</em></div></div>
+  <div class="stat"><span class="si">🎓</span><div><b>DNP, PMHNP</b><em>Board-certified provider</em></div></div>
+  <div class="stat"><span class="si">📍</span><div><b>All of California</b><em>Statewide telehealth</em></div></div>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap about-grid about">
+  <div class="about-photo"><div class="ph" id="aboutPhoto">
+    <img src="assets/main-logo.png" alt="ZenZone Psychiatry">
+    <div style="font-family:var(--serif);font-size:20px;color:var(--green2)">May Akalemeaku, DNP</div>
+    <div style="font-size:13px;color:var(--muted);font-weight:600">PMHNP · MSN</div>
+  </div></div>
+  <div>
+    <span class="eyebrow">About the Provider</span>
+    <h2 id="provName">Meet May Akalemeaku, DNP, PMHNP, MSN</h2>
+    <div class="creds">
+      <span class="chip">Doctor of Nursing Practice</span>
+      <span class="chip">Board-certified PMHNP</span>
+      <span class="chip">MSN · Psychiatric Mental Health</span>
+      <span class="chip">Lifespan care</span>
+    </div>
+    <div id="provBio">
+      <p>A doctorally prepared, board-certified Psychiatric Mental Health Nurse Practitioner, I bring decades of service and compassion to every visit. Before nursing, I spent 24 years as a special education teacher, supporting students with learning disabilities, ADHD, autism and complex behavioral needs — experiences that taught me patience, empathy and the importance of caring for the whole person, not just a diagnosis.</p>
+      <p>I earned my BSN, then an MSN specializing in Psychiatric Mental Health, and completed my Doctor of Nursing Practice (DNP) at Walden University. My clinical experience spans inpatient behavioral and outpatient psychiatric settings — caring for people with depression, anxiety, mood disorders, psychosis, trauma and other complex concerns across the lifespan.</p>
+      <p>At ZenZone Psychiatry, my mission is to make mental health care safe, accessible, compassionate and personalized. Together, we'll build a treatment plan that aligns with your goals, supports your healing and strengthens your resilience for long-term well-being.</p>
+    </div>
+    <a href="#" class="btn green" id="aboutBook" style="margin-top:6px">Schedule with May</a>
+  </div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--cream)"><div class="wrap">
+  <div class="sec-h">
+    <span class="eyebrow">How we help</span>
+    <h2>Our services</h2>
+    <p>Evidence-based telehealth psychiatry with structured clinical guidance for individuals and families across California.</p>
+  </div>
+  <div class="svc-grid" id="svcGrid"></div>
+</div></section>
+
+<!-- CONDITIONS -->
+<section class="cond-bg"><div class="wrap center">
+  <span class="eyebrow">We're here for</span>
+  <h2 style="font-size:clamp(24px,3.4vw,34px);margin:8px 0 22px">Conditions we evaluate &amp; treat</h2>
+  <div class="cond" id="condList"></div>
+</div></section>
+
+<!-- RATES -->
+<section id="rates"><div class="wrap">
+  <div class="sec-h">
+    <span class="eyebrow">Simple, transparent pricing</span>
+    <h2>Rates</h2>
+    <p>No insurance? No problem. Self-pay rates based on California standards — and we accept many insurance plans too.</p>
+  </div>
+  <div class="rates-grid">
+    <table class="rates" id="ratesTable"><thead><tr><th>Service</th><th>Duration</th><th style="text-align:right">Fee</th></tr></thead><tbody></tbody></table>
+    <div class="pay-card">
+      <h3>Insurance &amp; payment</h3>
+      <p>We accept many insurance plans (see below). For self-pay, we accept:</p>
+      <div class="ways" id="payWays"><span>Zelle</span><span>PayPal</span></div>
+      <p style="margin-top:16px">We'll verify your specific coverage before your first visit — no charge to check.</p>
+      <a href="#insurance" class="btn light" style="border-color:rgba(255,255,255,.8)">See accepted insurance</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- INSURANCE -->
+<section id="insurance" style="background:var(--sage-soft)"><div class="wrap center">
+  <div class="sec-h">
+    <span class="eyebrow">Coverage &amp; access</span>
+    <h2>Insurance accepted</h2>
+    <p>We work with a variety of insurance providers to support access across different plans. Tell us your plan when you book and we'll verify your benefits.</p>
+  </div>
+  <div class="ins-grid" id="insList"></div>
+  <p class="note" style="margin-top:18px">Plan participation can change — please confirm your specific coverage with us before your first visit.</p>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <div class="sec-h">
+    <span class="eyebrow">Good to know</span>
+    <h2>Frequently asked questions</h2>
+    <p>How telepsychiatry works and what sets this care apart.</p>
+  </div>
+  <div class="faq-wrap" id="faqWrap"></div>
+</div></section>
+
+<!-- BOOKING BAND -->
+<section class="book-band"><div class="wrap center">
+  <span class="eyebrow" style="color:var(--sage2)">Take the first step</span>
+  <h2 style="font-size:clamp(26px,3.6vw,38px);margin-top:8px">Your mental health matters.</h2>
+  <p>Book a confidential telehealth appointment with ZenZone Psychiatry. Evening and Saturday appointments are available throughout California. New patients welcome.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+    <a href="#" class="btn gold" id="bandBook">Book on Zocdoc</a>
+    <a href="#" class="btn light" id="bandCall" style="border-color:rgba(255,255,255,.8)">Call (909) 288-4915</a>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--cream)"><div class="wrap">
+  <div class="sec-h">
+    <span class="eyebrow">Get in touch</span>
+    <h2>Contact ZenZone Psychiatry</h2>
+    <p>Questions about care, appointments or coverage? Send a message and we'll respond promptly.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="item"><span class="ic">📞</span><div><b>Call us</b><span id="ciPhone">(909) 288-4915</span></div></div>
+      <div class="item"><span class="ic">✉️</span><div><b>Email</b><span id="ciEmail">info@zenzonepsychiatry.com</span></div></div>
+      <div class="item"><span class="ic">📍</span><div><b>Service area</b><span>Telehealth across California · Ontario, CA based</span></div></div>
+      <div class="item"><span class="ic">🗓️</span><div><b>Book online</b><span><a href="#" id="ciBook" style="color:var(--green);text-decoration:underline">Schedule on Zocdoc</a></span></div></div>
+    </div>
+    <form id="contactForm" onsubmit="return sendMsg(event)">
+      <div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
+      <div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@email.com"></div>
+      <div class="field"><label>Phone</label><input name="phone" placeholder="(000) 000-0000"></div>
+      <div class="field"><label>How can we help?</label><textarea name="message" rows="3" placeholder="A few words about what you're looking for"></textarea></div>
+      <button type="submit" class="btn green" style="width:100%;justify-content:center">Send message</button>
+      <p class="note" style="margin-top:8px;text-align:center">For emergencies, call 911 or 988. This form is not for urgent care.</p>
+    </form>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <img src="assets/main-logo.png" alt="ZenZone Psychiatry">
+      <p style="margin-top:14px;font-size:14px;color:#9db89a;max-width:30ch">Compassionate, precision-driven telepsychiatry across California with May Akalemeaku, DNP, PMHNP.</p>
+      <div class="crisis"><b style="color:#fff">In a crisis?</b> If you're in danger or thinking of harming yourself, call or text <b>988</b> (Suicide &amp; Crisis Lifeline) or dial <b>911</b>. ZenZone Psychiatry is not an emergency service.</div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="#about">About the provider</a><br>
+      <a href="#services">Our services</a><br>
+      <a href="#rates">Rates</a><br>
+      <a href="#insurance">Insurance accepted</a><br>
+      <a href="#faq">FAQs</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a id="fPhone" href="tel:+19092884915">📞 (909) 288-4915</a><br>
+      <a id="fEmail" href="mailto:info@zenzonepsychiatry.com">✉ info@zenzonepsychiatry.com</a><br>
+      <a href="#" id="fBook">🗓️ Book on Zocdoc</a><br>
+      <span style="font-size:14px">Telehealth · California</span>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© <span id="yr"></span> ZenZone Psychiatry. All rights reserved.</span>
+    <span>Confidential &amp; HIPAA-conscious telepsychiatry.</span>
+  </div>
+</div></footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  /* ---------- Config (editable in admin → localStorage) ---------- */
+  var DEFAULTS = {
+    providerName:'Meet May Akalemeaku, DNP, PMHNP, MSN',
+    phone:'(909) 288-4915',
+    email:'info@zenzonepsychiatry.com',
+    zocdoc:'https://www.zocdoc.com/practice/zenzone-psychiatry-153065?lock=true&isNewPatient=false&referrerType=widget',
+    bookingKey:'',   /* Web3Forms access key for the contact form (optional) */
+    bio:'',          /* optional: override provider bio (HTML). Blank = default. */
+    photo:'',        /* optional: provider headshot (data URL). Blank = logo placeholder. */
+    heroPhoto:'',    /* optional: hero background image (data URL). Blank = default. */
+    rates:[
+      ['Psychiatric Initial Evaluation','45–60 min','$350'],
+      ['Psychiatric Follow-up','20–30 min','$200'],
+      ['Psychotherapy Initial Evaluation','45 min','$250'],
+      ['Psychotherapy Follow-up','20–30 min','$150']
+    ],
+    payments:['Zelle','PayPal']
+  };
+  var CFG = Object.assign({}, DEFAULTS);
+  try{ CFG = Object.assign(CFG, JSON.parse(localStorage.getItem('zz_cfg')||'{}')); }catch(e){}
+
+  var SERVICES = [
+    ['🧭','Psychiatric Evaluations','Comprehensive evaluations that clarify symptoms and guide a clear plan of care.'],
+    ['💊','Medication Management','Thoughtful medication review and adjustment aligned with your needs and response.'],
+    ['⚡','ADHD Assessment & Care','Careful assessment of attention patterns to guide structured, effective ADHD plans.'],
+    ['🌧️','Depression','Evaluation of depressive patterns to support consistent, effective treatment.'],
+    ['🌊','Anxiety','Monitoring anxiety patterns to support calmer days and emotional management.'],
+    ['🔄','Bipolar & Mood','Tracking the patterns that influence mood for organized monitoring and care.'],
+    ['🔁','OCD','Understanding compulsive cycles to support healthier, steadier responses.'],
+    ['🧩','Autism Spectrum','Assessment of behavioral traits to guide supportive, individualized interventions.'],
+    ['🍃','Eating Disorders','Examining eating patterns to guide structured, compassionate treatment direction.'],
+    ['🕊️','Trauma-Informed Support','Care that recognizes trauma cues and keeps every session safe and supportive.'],
+    ['👪','Psychoeducation','Clear explanations of diagnoses so patients and families can coordinate care.'],
+    ['💻','Telehealth (CA)','Secure virtual sessions that keep your care consistent, wherever you are.']
+  ];
+  var CONDITIONS = ['Anxiety','Depression','ADHD','Bipolar & Mood','Trauma & PTSD','OCD','Autism Spectrum','Eating Disorders','Psychosis','Mood Disorders','Stress & Burnout','Medication Management'];
+  var INSURERS = ['Aetna','Aetna Student Health','Anthem Blue Cross','Cigna','United Healthcare','Optum / UHC','Medicare','Medi-Cal','Multiplan','Meritain Health','Curative','Carelon Behavioral Health','HMC','AmeriHealth Administrators','AmeriHealth Administrators — Medicare','L.A. Care Health Plan','L.A. Care Medicare Plus (HMO D-SNP)','SFHP Care Plus (HMO D-SNP)','Santa Clara Family Health Plan','San Francisco Health Plan','Health Plan of San Joaquin','Gold Coast Health Plan'];
+  var FAQS = [
+    ['How does ZenZone Psychiatry maintain clinical accuracy through virtual care?','Care is guided by detailed clinical review, with the provider closely observing symptom patterns and medication responses during each session. This allows diagnostic direction and treatment adjustments to reflect your real presentation rather than assumptions.'],
+    ['What makes this different from a traditional in-person practice?','Services are delivered through structured telepsychiatry that preserves evaluation accuracy, follow-up consistency and medication oversight — without requiring travel, so your care continues even during scheduling or mobility limitations.'],
+    ['How is long-term progress monitored over time?','Through ongoing symptom tracking, medication reviews and outcome evaluation during regular virtual sessions, so treatment stays aligned with how you’re actually responding rather than an earlier snapshot.'],
+    ['What role does psychoeducation play for patients and families?','Psychoeducation helps you and your family understand diagnoses, treatment direction and how symptoms develop — supporting coordinated, informed involvement throughout your care.'],
+    ['Do you provide telepsychiatry for older adults?','Yes. Care is structured to address mood, cognitive changes, medication tolerance and functional shifts, so older adults can stay engaged in treatment without relying on transportation or in-person visits.']
+  ];
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function tel(p){return 'tel:+1'+String(p).replace(/[^0-9]/g,'');}
+
+  /* render */
+  document.getElementById('svcGrid').innerHTML = SERVICES.map(function(s){return '<div class="svc"><div class="ic">'+s[0]+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p></div>';}).join('');
+  document.getElementById('condList').innerHTML = CONDITIONS.map(function(c){return '<span>'+esc(c)+'</span>';}).join('');
+  document.getElementById('insList').innerHTML = INSURERS.map(function(i){return '<span>'+esc(i)+'</span>';}).join('');
+  document.getElementById('faqWrap').innerHTML = FAQS.map(function(f){return '<details class="faq"><summary><span>'+esc(f[0])+'</span><span class="pm">+</span></summary><div class="ans">'+esc(f[1])+'</div></details>';}).join('');
+
+  function applyCfg(){
+    document.getElementById('provName').textContent = CFG.providerName;
+    ['tbPhone','hcPhone','fPhone'].forEach(function(id){var e=document.getElementById(id);if(e){e.href=tel(CFG.phone);}});
+    document.getElementById('tbPhone').textContent='📞 '+CFG.phone;
+    document.getElementById('hcPhone').innerHTML='<span class="ic">📞</span> '+CFG.phone;
+    document.getElementById('fPhone').textContent='📞 '+CFG.phone;
+    document.getElementById('ciPhone').textContent=CFG.phone;
+    document.getElementById('heroCall').textContent='Call '+CFG.phone;
+    document.getElementById('bandCall').textContent='Call '+CFG.phone;
+    ['tbEmail','hcEmail','fEmail'].forEach(function(id){var e=document.getElementById(id);if(e){e.href='mailto:'+CFG.email;}});
+    document.getElementById('tbEmail').textContent='✉ '+CFG.email;
+    document.getElementById('hcEmail').innerHTML='<span class="ic">✉️</span> '+CFG.email;
+    document.getElementById('fEmail').textContent='✉ '+CFG.email;
+    document.getElementById('ciEmail').textContent=CFG.email;
+    ['navBook','heroBook','hcBook','aboutBook','bandBook','ciBook','fBook'].forEach(function(id){var e=document.getElementById(id);if(e){e.href=CFG.zocdoc;e.target='_blank';e.rel='noopener';}});
+    // rates
+    document.querySelector('#ratesTable tbody').innerHTML = (CFG.rates||[]).map(function(r){return '<tr><td class="svc-n">'+esc(r[0])+'</td><td>'+esc(r[1])+'</td><td style="text-align:right"><span class="fee">'+esc(r[2])+'</span></td></tr>';}).join('');
+    document.getElementById('payWays').innerHTML = (CFG.payments||[]).map(function(p){return '<span>'+esc(p)+'</span>';}).join('');
+    if((CFG.bio||'').trim()){ document.getElementById('provBio').innerHTML = CFG.bio; }
+    if((CFG.photo||'').trim()){ document.getElementById('aboutPhoto').outerHTML = '<img id="aboutPhoto" src="'+CFG.photo+'" alt="'+esc(CFG.providerName)+'">'; }
+    if((CFG.heroPhoto||'').trim()){ var hb=document.getElementById('heroBg'); if(hb){ hb.style.backgroundImage='url('+CFG.heroPhoto+')'; hb.style.opacity='.3'; } }
+  }
+  applyCfg();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('heroCall').addEventListener('click',function(e){e.preventDefault();location.href=tel(CFG.phone);});
+  document.getElementById('bandCall').addEventListener('click',function(e){e.preventDefault();location.href=tel(CFG.phone);});
+
+  function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2800);}
+
+  function sendMsg(e){
+    e.preventDefault();
+    var f=e.target,data={};new FormData(f).forEach(function(v,k){data[k]=v;});
+    var done=function(){ f.reset(); toast('Thank you — your message was sent. We’ll be in touch soon.'); };
+    var key=(CFG.bookingKey||'').trim();
+    if(key){
+      fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify(Object.assign({access_key:key,subject:'New ZenZone Psychiatry message',from_name:'ZenZone Website'},data))})
+        .then(done).catch(function(){ fallbackMail(data); });
+    } else { fallbackMail(data); }
+    return false;
+    function fallbackMail(d){
+      var body='Name: '+(d.name||'')+'%0D%0AEmail: '+(d.email||'')+'%0D%0APhone: '+(d.phone||'')+'%0D%0A%0D%0A'+(d.message||'');
+      window.location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent('Website message from '+(d.name||''))+'&body='+body;
+      done();
+    }
+  }
+  // close mobile nav on link tap
+  document.querySelectorAll('#navLinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open');});});
+</script>
+</body>
+</html>
