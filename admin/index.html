@@ -577,7 +577,7 @@ body{overflow:auto!important;background:var(--cream,#F7FBF4)}
     <div class="head"><div class="k">Reach out</div><h2>Let's find your moment</h2><p>Questions or ready to begin? We're here.</p></div>
     <div class="cinfo">
       <div class="ci-list">
-        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 5c0 9 6 15 15 15 1 0 1.8-.8 1.8-1.8v-2.5c0-.9-.7-1.6-1.6-1.7l-2.8-.3c-.6 0-1.1.3-1.4.8l-.8 1.3c-2.3-1.1-4.2-3-5.3-5.3l1.3-.8c.5-.3.8-.8.8-1.4l-.3-2.8C10.9 4.3 10.2 3.6 9.3 3.6H6.8C5.8 3.6 5 4.4 5 5.4Z" stroke-linejoin="round"/></svg></div><div><b>Call or text</b><a class="j-phone-link j-phone" href="tel:+19092884915">(909) 288-4915</a></div></div>
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 5c0 9 6 15 15 15 1 0 1.8-.8 1.8-1.8v-2.5c0-.9-.7-1.6-1.6-1.7l-2.8-.3c-.6 0-1.1.3-1.4.8l-.8 1.3c-2.3-1.1-4.2-3-5.3-5.3l1.3-.8c.5-.3.8-.8.8-1.4l-.3-2.8C10.9 4.3 10.2 3.6 9.3 3.6H6.8C5.8 3.6 5 4.4 5 5.4Z" stroke-linejoin="round"/></svg></div><div id="phoneList"><b>Call or text</b><a class="j-phone-link j-phone" href="tel:+19092884915">(909) 288-4915</a></div></div>
         <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6" stroke-linecap="round"/></svg></div><div><b>Email</b><a class="j-email-link j-email" href="mailto:info@zenzonepsychiatry.com">info@zenzonepsychiatry.com</a></div></div>
         <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Visits</b><span class="j-address">Secure telehealth by appointment · All of California</span></div></div>
         <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18" stroke-linecap="round"/></svg></div><div><b>Hours</b><span class="j-hours">Mon–Fri · 9:00 AM – 6:00 PM</span></div></div>
@@ -703,7 +703,7 @@ body{overflow:auto!important;background:var(--cream,#F7FBF4)}
       </div>
 
       <div class="tabpane active" id="tab-contact">
-        <div class="row2"><div class="field"><label>Phone</label><input id="s_phone"></div><div class="field"><label>Email</label><input id="s_email" type="email"></div></div>
+        <div class="row2"><div class="field"><label>Phone number(s) <span style="font-weight:400;color:var(--mute)">— separate multiple with commas</span></label><input id="s_phone" placeholder="(909) 288-4915, (909) 555-5555"></div><div class="field"><label>Email</label><input id="s_email" type="email"></div></div>
         <div class="field"><label>Visits / location line</label><input id="s_address"></div>
         <div class="field"><label>Hours</label><input id="s_hours"></div>
         <div class="admSub" style="margin:6px 0 2px">Booking links</div>
@@ -843,8 +843,10 @@ body{overflow:auto!important;background:var(--cream,#F7FBF4)}
 
   function applySettings(){
     var s=SET();
-    document.querySelectorAll('.j-phone').forEach(function(e){e.textContent=s.phone;});
-    document.querySelectorAll('.j-phone-link').forEach(function(e){e.setAttribute('href','tel:'+s.phone.replace(/[^0-9+]/g,''));});
+    var _nums=(s.phone||'').split(',').map(function(x){return x.trim();}).filter(Boolean); var _primary=_nums[0]||'';
+    document.querySelectorAll('.j-phone').forEach(function(e){e.textContent=_primary;});
+    document.querySelectorAll('.j-phone-link').forEach(function(e){e.setAttribute('href','tel:'+_primary.replace(/[^0-9+]/g,''));});
+    var _pl=document.getElementById('phoneList'); if(_pl){ _pl.innerHTML=''; var _b=document.createElement('b'); _b.textContent=(_nums.length>1?'Call or text':'Call or text'); _pl.appendChild(_b); _nums.forEach(function(n){ var _a=document.createElement('a'); _a.className='j-phone-link2'; _a.href='tel:'+n.replace(/[^0-9+]/g,''); _a.textContent=n; _a.style.display='block'; _pl.appendChild(_a); }); }
     document.querySelectorAll('.j-email').forEach(function(e){e.textContent=s.email;});
     document.querySelectorAll('.j-email-link').forEach(function(e){e.setAttribute('href','mailto:'+s.email);});
     document.querySelectorAll('.j-address').forEach(function(e){e.textContent=s.address;});
