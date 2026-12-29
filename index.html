@@ -652,127 +652,6 @@
 </div>
 
 <!-- ADMIN -->
-<div class="ov-bg" id="adminBg">
-  <div class="card-modal wide">
-    <button class="x" onclick="closeAdmin()">✕</button>
-
-    <div id="adLogin">
-      <h3>Staff login</h3>
-      <p class="sub">Manage your ZenZone site — contact details, your photo, reel images and password — from any device.</p>
-      <div class="field"><label>Password</label><input id="adPass" type="password" placeholder="Enter password" onkeydown="if(event.key==='Enter')adminLogin()"></div>
-      <button class="btn btn-navy" style="width:100%" onclick="adminLogin()">Sign in</button>
-      <div class="msg" id="adLoginMsg"></div>
-      <span class="link" onclick="showForgot()">Forgot password?</span>
-    </div>
-
-    <div id="adForgot" hidden>
-      <h3>Reset your password</h3>
-      <p class="sub">We'll email a 6‑digit reset code to your recovery email.</p>
-      <div id="forgotStep1">
-        <div class="field"><label>Recovery email</label><input id="fgEmail" type="email" placeholder="you@email.com"></div>
-        <button class="btn btn-navy" style="width:100%" onclick="sendReset()">Email me a reset code</button>
-      </div>
-      <div id="forgotStep2" hidden>
-        <div class="field"><label>Reset code (from your email)</label><input id="fgCode" placeholder="6‑digit code" inputmode="numeric"></div>
-        <div class="field"><label>New password</label><input id="fgNew" type="password" placeholder="New password"></div>
-        <button class="btn btn-olive" style="width:100%" onclick="confirmReset()">Set new password</button>
-      </div>
-      <div class="msg" id="fgMsg"></div>
-      <span class="link" onclick="backToLogin()">← Back to sign in</span>
-    </div>
-
-    <div id="adPanel" hidden>
-      <h3 style="margin-bottom:2px">ZenZone admin</h3>
-      <p class="sub">Changes save instantly on this device. <span id="syncNote"></span></p>
-      <div class="tabs">
-        <button class="active" data-tab="contact" onclick="adTab('contact')">Contact</button>
-        <button data-tab="provider" onclick="adTab('provider')">Clinician</button>
-        <button data-tab="photos" onclick="adTab('photos')">Reel photos</button>
-        <button data-tab="bookings" onclick="adTab('bookings')">Bookings</button>
-        <button data-tab="messages" onclick="adTab('messages')">Messages</button>
-        <button data-tab="reports" onclick="adTab('reports')">Reports</button>
-        <button data-tab="security" onclick="adTab('security')">Security</button>
-      </div>
-
-      <div class="tabpane active" id="tab-contact">
-        <div class="row2"><div class="field"><label>Phone</label><input id="s_phone"></div><div class="field"><label>Email</label><input id="s_email" type="email"></div></div>
-        <div class="field"><label>Visits / location line</label><input id="s_address"></div>
-        <div class="field"><label>Hours</label><input id="s_hours"></div>
-        <div class="admSub" style="margin:6px 0 2px">Booking links</div>
-        <div class="field"><label>Zocdoc link</label><input id="s_zocdoc" placeholder="https://www.zocdoc.com/practice/…"></div>
-        <div class="field"><label>Headway link</label><input id="s_headway" placeholder="https://care.headway.co/providers/…"></div>
-        <div class="field"><label>Grow Therapy link</label><input id="s_grow" placeholder="https://growtherapy.com/…"></div>
-        <div class="field"><label>Alert email(s) <span style="font-weight:400;color:var(--mute)">(new booking &amp; chat‑lead alerts; separate multiple with commas)</span></label><input id="s_notify" type="text"></div>
-        <button class="btn btn-olive" onclick="saveContact()">Save contact</button>
-        <div class="msg" id="contactMsg"></div>
-      </div>
-
-      <div class="tabpane" id="tab-provider">
-        <div class="photorow">
-          <img id="pvThumb" alt="" src="">
-          <div class="pr-main"><b>Clinician headshot</b><span>Upload from your phone or computer (JPG/PNG).</span></div>
-          <label class="up">Upload<input type="file" accept="image/*" onchange="uploadHeadshot(this)"></label>
-        </div>
-        <div class="row2"><div class="field"><label>Name</label><input id="s_pvName"></div><div class="field"><label>Credential line</label><input id="s_pvCred"></div></div>
-        <div class="field"><label>Bio</label><textarea id="s_pvBio" rows="5"></textarea></div>
-        <button class="btn btn-olive" onclick="saveProvider()">Save clinician</button>
-        <span class="link" onclick="removeHeadshot()">Remove headshot (use monogram)</span>
-        <div class="msg" id="provMsg"></div>
-      </div>
-
-      <div class="tabpane" id="tab-photos">
-        <div class="admNote">Tap <b>Replace</b> on any card to upload a new photo from your phone gallery or camera. Updates appear immediately.</div>
-        <div class="admSub">Hero reel (top of page)</div>
-        <div id="heroAdmin"></div>
-        <label class="up" style="display:inline-flex;margin:2px 0 12px">+ Add hero photo<input type="file" accept="image/*" onchange="addHero(this)"></label>
-        <div class="admSub">“Where we care” reel (states)</div>
-        <div id="statesAdmin"></div>
-        <div class="admSub">“What we treat” reel (conditions)</div>
-        <div id="condsAdmin"></div>
-        <span class="link" onclick="resetPhotos()">Reset all reel photos to originals</span>
-        <div class="msg" id="photoMsg"></div>
-      </div>
-
-      <div class="tabpane" id="tab-bookings">
-        <div class="admNote">Every booking request from the site appears here, and an alert email is sent to your booking address.</div>
-        <div id="bookingsAdmin"><p style="color:var(--mute);font-size:13px">Loading…</p></div>
-        <span class="link" onclick="loadBookings()">↻ Refresh</span>
-      </div>
-
-      <div class="tabpane" id="tab-messages">
-        <div class="admNote">Visitors who start a chat leave their name, email &amp; phone here, with the conversation.</div>
-        <div id="chatsAdmin"><p style="color:var(--mute);font-size:13px">Loading…</p></div>
-        <span class="link" onclick="loadChats()">↻ Refresh</span>
-      </div>
-
-      <div class="tabpane" id="tab-reports">
-        <div class="admNote">Live website analytics and lead‑capture report (chat + bookings), updated as people visit.</div>
-        <div class="admSub">Website analytics</div>
-        <div id="anaStats" class="rstats"></div>
-        <div id="anaChart"></div>
-        <div class="admSub" style="margin-top:16px">Lead capture</div>
-        <div id="leadStats" class="rstats"></div>
-        <div id="leadList"></div>
-        <span class="link" onclick="loadReports()">↻ Refresh</span>
-        <div class="msg" id="repMsg"></div>
-      </div>
-
-      <div class="tabpane" id="tab-security">
-        <div class="field"><label>Current password</label><input id="s_cur" type="password"></div>
-        <div class="row2"><div class="field"><label>New password</label><input id="s_new" type="password"></div><div class="field"><label>Confirm new password</label><input id="s_new2" type="password"></div></div>
-        <button class="btn btn-navy" onclick="changePw()">Update password</button>
-        <div class="msg" id="pwMsg"></div>
-        <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-        <div class="field"><label>Recovery email (where reset codes are sent)</label><input id="s_recovery" type="email"></div>
-        <button class="btn btn-outline" onclick="saveRecovery()">Save recovery email</button>
-        <div class="msg" id="recMsg"></div>
-      </div>
-
-      <div style="margin-top:16px;text-align:right"><span class="link" onclick="adminLogout()">Sign out</span></div>
-    </div>
-  </div>
-</div>
-
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
 
@@ -891,7 +770,7 @@
   applySettings();
   /* pull live, shared content for every visitor */
   fetch(API+'/api/settings').then(function(r){return r.json();}).then(function(remote){
-    if(remote&&typeof remote==='object'&&Object.keys(remote).length){ STATE=Object.assign(clone(DEF),remote); cacheLocal(); applySettings(); if(adminOpen&&AUTH_PW)fillPanel(); }
+    if(remote&&typeof remote==='object'&&Object.keys(remote).length){ STATE=Object.assign(clone(DEF),remote); cacheLocal(); applySettings(); }
   }).catch(function(){});
 
   /* lightweight visit tracking (for admin analytics) */
@@ -949,12 +828,9 @@
   }
 
   /* ---------- admin (server-backed) ---------- */
-  function openAdmin(){document.getElementById('adminBg').classList.add('open');document.body.style.overflow='hidden';adminOpen=true;showLogin();}
-  function closeAdmin(){document.getElementById('adminBg').classList.remove('open');document.body.style.overflow='';adminOpen=false;}
-  document.getElementById('adminBg').addEventListener('click',function(e){if(e.target===this)closeAdmin();});
+  function openAdmin(){var b=document.getElementById('adminBg');if(!b)return;b.classList.add('open');document.body.style.overflow='hidden';adminOpen=true;showLogin();}
+  function closeAdmin(){var b=document.getElementById('adminBg');if(b)b.classList.remove('open');document.body.style.overflow='';adminOpen=false;}
   function checkAdminHash(){ var h=(location.hash||'').toLowerCase(); if(h==='#zenadmin2026'||h==='#staff-login'||h==='#admin'){ openAdmin(); } }
-  setTimeout(checkAdminHash,300);
-  window.addEventListener('hashchange',checkAdminHash);
   function show(id){['adLogin','adForgot','adPanel'].forEach(function(x){document.getElementById(x).hidden=(x!==id);});}
   function showLogin(){show('adLogin');document.getElementById('adLoginMsg').textContent='';document.getElementById('adPass').value='';}
   function showForgot(){show('adForgot');document.getElementById('forgotStep1').hidden=false;document.getElementById('forgotStep2').hidden=true;document.getElementById('fgMsg').textContent='';document.getElementById('fgEmail').value=STATE.email;}
