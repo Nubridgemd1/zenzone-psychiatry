@@ -28,6 +28,12 @@
   .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);background:var(--olive-soft);padding:7px 14px;border-radius:40px}
   .btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;border-radius:40px;padding:13px 26px;cursor:pointer;border:0;transition:.18s;font-family:var(--ff-b);min-height:48px}
   .btn-olive{background:var(--olive);color:#fff}.btn-olive:hover{background:var(--olive2)}
+  .gsband{background:linear-gradient(135deg,var(--olive),var(--navy2));color:#fff;text-align:center;padding:54px 22px}
+  .gsband .wrap{max-width:760px;display:block}
+  .gsband h3{font-family:var(--ff-d);font-size:clamp(22px,3.6vw,31px);color:#fff;margin:0 0 9px;line-height:1.14}
+  .gsband p{color:rgba(255,255,255,.92);font-size:16px;line-height:1.5;margin:0 auto 20px;max-width:46ch}
+  .gsband .btn{background:#fff;color:var(--olive);font-weight:700;box-shadow:0 12px 26px -12px rgba(0,0,0,.45)}
+  .gsband .btn:hover{background:var(--cream);transform:translateY(-2px)}
   .btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy2)}
   .btn-ghost{background:transparent;border:1.6px solid rgba(255,255,255,.45);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.1)}
   .btn-outline{background:#fff;border:1.6px solid var(--line);color:var(--navy)}.btn-outline:hover{border-color:var(--olive);color:var(--olive)}
@@ -435,6 +441,14 @@
   </div>
 </section>
 
+<section class="gsband">
+  <div class="wrap">
+    <h3>Ready to feel like yourself again?</h3>
+    <p>Taking the first step is the hardest part — we make the rest easy, private and unhurried.</p>
+    <button class="btn" onclick="openBook()">Click here to get started →</button>
+  </div>
+</section>
+
 <!-- PROVIDER -->
 <section class="sec cream" id="provider">
   <div class="wrap prov">
@@ -479,6 +493,14 @@
       <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M14 20c0-2.2 1.5-3.6 3.5-3.6S21 17.8 21 20" stroke-linecap="round"/></svg></div><h3>Care for Every Stage</h3><p>Adolescents, adults and older adults — attentive, personalized care across the lifespan.</p></div>
       <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3a6 6 0 0 1 6 6c0 4-6 12-6 12S6 13 6 9a6 6 0 0 1 6-6Z" stroke-linejoin="round"/><circle cx="12" cy="9" r="2"/></svg></div><h3>Wellness &amp; Crisis Support</h3><p>Stress, burnout and life transitions — plus guidance to the right help in urgent moments.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="gsband">
+  <div class="wrap">
+    <h3>Not sure where to begin?</h3>
+    <p>Whatever you&rsquo;re facing, you don&rsquo;t have to figure it out alone — real support is one message away.</p>
+    <button class="btn" onclick="openBook()">Click here to get the help you need →</button>
   </div>
 </section>
 
@@ -531,6 +553,14 @@
         <div class="sp-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;flex:none"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke-linecap="round"/></svg>Self-pay by Zelle or PayPal · insurance also accepted · details shared when you book</div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="gsband">
+  <div class="wrap">
+    <h3>Your first appointment is a click away.</h3>
+    <p>Book securely online with Zocdoc, or reach out and we&rsquo;ll help you find the right time.</p>
+    <button class="btn" onclick="openBook()">Click here to get started →</button>
   </div>
 </section>
 
@@ -829,9 +859,8 @@
     var ct=document.getElementById('condsTrack'); var cc=s.conds.map(condCard).join(''); ct.innerHTML=cc+cc;
     renderHero(s);
     renderSelfpay(s);
-    var z=document.getElementById('bkZocdoc'); if(z)z.href=s.zocdoc||'#';
-    var hw=document.getElementById('bkHeadway'); if(hw)hw.href=s.headway||'#';
-    var gr=document.getElementById('bkGrow'); if(gr)gr.href=s.grow||'#';
+    var setOpt=function(id,url){var e=document.getElementById(id);if(!e)return;if(url){e.href=url;e.style.display='';}else{e.style.display='none';}};
+    setOpt('bkZocdoc',s.zocdoc||'https://www.zocdoc.com/practice/zenzone-psychiatry-153065?lock=true&isNewPatient=false&referrerType=widget'); setOpt('bkHeadway',s.headway); setOpt('bkGrow',s.grow);
   }
   /* ---------- self-pay Stripe checkout ---------- */
   function money(cents){ var n=(Number(cents)||0)/100; return '$'+n.toFixed(2); }
